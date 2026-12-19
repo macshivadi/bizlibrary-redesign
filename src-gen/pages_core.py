@@ -1,5 +1,5 @@
 """Core & Conversion pages (5): index, demo, pricing, why-bizlibrary, contact."""
-from layout import render_page, proof_rail, closing_cta
+from layout import render_page, proof_rail, closing_cta, logo_bar, g2_badges
 
 
 def build_core_pages():
@@ -105,6 +105,8 @@ def build_core_pages():
     "We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
     "Michelle M. · Director of Training &amp; Development"
 )}
+
+{logo_bar("", "Trusted by teams at")}
 
 <section class="section">
   <div class="wrap">
@@ -221,6 +223,18 @@ def build_core_pages():
   </div>
 </section>
 
+<section class="section trust-band">
+  <div class="wrap trust-split">
+    <div>
+      <div class="eyebrow">Proof you can check</div>
+      <h2>Recognized by the teams who use learning platforms every day.</h2>
+      <p>BizLibrary is reviewed by HR and L&amp;D leaders on G2, and every client is paired with a Dedicated Client Experience Manager.</p>
+      <a class="link" href="customers/index.html">Read customer outcomes →</a>
+    </div>
+    {g2_badges("")}
+  </div>
+</section>
+
 <section class="section canvas">
   <div class="wrap">
     <div class="sec-center">
@@ -276,6 +290,8 @@ def build_core_pages():
           <span class="badge">Dedicated Client Experience Manager</span>
         </div>
 
+        {g2_badges("", "Rated by customers on G2", "compact")}
+
         <h3 style="font-size:22px;margin-top:34px">What happens in your 20-minute demo</h3>
         <ul class="timeline">
           <li><b>01 · Align on your priority (5 min)</b><span>Share your learner count, key compliance or ramp goals, and current HRIS/LMS stack.</span></li>
@@ -329,6 +345,8 @@ def build_core_pages():
     </div>
   </div>
 </section>
+
+{logo_bar("", "Trusted by teams at")}
 
 {proof_rail(
     [("13,000<em>+</em>", "Curated courses"), ("30 sec", "Audit report pull"), ("1:1", "Dedicated CXM")],
@@ -485,6 +503,18 @@ def build_core_pages():
         </ul>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="section trust-band">
+  <div class="wrap trust-split">
+    <div>
+      <div class="eyebrow">Proof you can check</div>
+      <h2>Recognized on G2 by learning leaders.</h2>
+      <p>Independent reviews from HR and L&amp;D teams back up the substance: curated content, practical AI practice, and a partner that stays with you after launch.</p>
+      <a class="link" href="customers/index.html">Read customer outcomes →</a>
+    </div>
+    {g2_badges("")}
   </div>
 </section>
 

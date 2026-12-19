@@ -1,5 +1,5 @@
 """Product & Developer pages (6): bizlms, bizready, content-libraries, bizskills, bizai, developers."""
-from layout import render_page, proof_rail, closing_cta
+from layout import render_page, proof_rail, closing_cta, logo_bar, g2_badges
 
 
 def build_product_pages():
@@ -16,6 +16,22 @@ def build_product_pages():
       <a class="btn lg" href="../demo.html">Request a Demo</a>
       <a class="quiet" href="content-libraries.html">Explore Content Libraries <span class="arrow">→</span></a>
     </div>
+  </div>
+</section>
+
+<section class="section product-shot" style="padding-top:8px">
+  <div class="wrap">
+    <div class="stage-outer shot-frame">
+      <div class="stage-window">
+        <div class="stage-chrome">
+          <div class="chrome-lights"><i></i><i></i><i></i></div>
+          <div class="chrome-url">app.bizlibrary.com/dashboard</div>
+          <div style="width:44px"></div>
+        </div>
+        <img src="../assets/brand/product/bizlms-admin-dashboard.png" alt="BizLMS admin dashboard showing assignment status, active learners, approvals, leaderboard, and top topics by launches" width="613" height="408" decoding="async">
+      </div>
+    </div>
+    <p class="shot-caption">The BizLMS admin dashboard: assignment status, approvals, and engagement in one view.</p>
   </div>
 </section>
 

@@ -1,5 +1,5 @@
 """Use Cases (5), Industries (5), and Proof Hub (1) = 11 pages."""
-from layout import render_page, proof_rail, closing_cta
+from layout import render_page, proof_rail, closing_cta, logo_bar, g2_badges
 
 
 def _solution_template(
@@ -425,6 +425,8 @@ def build_solution_pages():
     "We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
     "Michelle M. · Director of Training &amp; Development"
 )}
+
+{logo_bar("../", "Featured clients")}
 
 <section class="section">
   <div class="wrap" data-filter-group>

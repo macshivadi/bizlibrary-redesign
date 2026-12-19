@@ -217,11 +217,75 @@ def render_page(
   {sticky_inner}
 </div>
 
+<div class="libby" data-libby>
+  <div class="libby-panel" id="libby-panel" role="dialog" aria-label="Ask Libby" hidden>
+    <div class="libby-head">
+      <div class="libby-title"><span class="libby-dot" aria-hidden="true"></span><b>Ask Libby</b></div>
+      <button type="button" class="libby-close" aria-label="Close Ask Libby" data-libby-close>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="libby-intro">Hi, I'm Libby. Pick a question or jump straight to the page.</p>
+    <div class="libby-prompts">
+      <a href="{u("pricing.html")}">See pricing <span aria-hidden="true">→</span></a>
+      <a href="{u("developers/index.html")}">Ask about SCIM / Content API <span aria-hidden="true">→</span></a>
+      <a href="{u("products/bizready.html")}#roleplay-studio">Try BizReady demo <span aria-hidden="true">→</span></a>
+      <a href="{u("demo.html")}">Request a Demo <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="libby-foot">Prefer a person? <a href="{u("contact.html")}">Contact our team</a></div>
+  </div>
+  <button type="button" class="libby-launcher" aria-expanded="false" aria-controls="libby-panel" data-libby-toggle>
+    <span class="libby-dot" aria-hidden="true"></span><span>Ask Libby</span>
+  </button>
+</div>
+
 <script src="{u("assets/site.js")}"></script>
 </body>
 </html>
 '''
 
+
+
+CUSTOMER_LOGOS = [
+    ("citgo.png", "CITGO"),
+    ("exeter.png", "Exeter"),
+    ("fujifilm.png", "Fujifilm"),
+    ("jazwares.png", "Jazwares"),
+    ("milos.png", "Milo's"),
+    ("premier.png", "Premier Truck Group"),
+    ("rawlings.png", "Rawlings"),
+]
+
+G2_BADGES = [
+    ("g2-leader-corporate-lms-fall-2026.png", "G2 Leader, Corporate Learning Management, Fall 2026"),
+    ("g2-leader-elearning-content-fall-2026.png", "G2 Leader, eLearning Content, Fall 2026"),
+    ("g2-winter-2026-high-performer.png", "G2 High Performer, Mid-Market, Winter 2026"),
+    ("g2-summer-2025-most-likely-to-recommend.png", "G2 Users Most Likely To Recommend, Enterprise, Summer 2025"),
+]
+
+
+def logo_bar(prefix: str, label: str = "Trusted by teams at") -> str:
+    items = "".join(
+        f'<li class="logo-{src.split(".")[0]}"><img src="{prefix}assets/brand/logos/{src}" alt="{alt}" loading="lazy" decoding="async"></li>'
+        for src, alt in CUSTOMER_LOGOS
+    )
+    return f'''<section class="logo-bar" aria-label="BizLibrary customers">
+  <div class="wrap">
+    <div class="logo-bar-label">{label}</div>
+    <ul class="logo-row">{items}</ul>
+  </div>
+</section>'''
+
+
+def g2_badges(prefix: str, label: str = "Recognized on G2", extra_class: str = "") -> str:
+    items = "".join(
+        f'<img src="{prefix}assets/brand/badges/{src}" alt="{alt}" loading="lazy" decoding="async">'
+        for src, alt in G2_BADGES
+    )
+    return f'''<div class="g2-badges {extra_class}">
+  <div class="g2-label">{label}</div>
+  <div class="g2-row">{items}</div>
+</div>'''
 
 def proof_rail(metrics, quote_text: str, quote_cite: str) -> str:
     m_html = "".join(

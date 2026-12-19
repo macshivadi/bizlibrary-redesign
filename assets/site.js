@@ -670,3 +670,40 @@
     });
   });
 })();
+
+/* Ask Libby: collapsed by default, never opens on load */
+(function () {
+  var root = document.querySelector('[data-libby]');
+  if (!root) return;
+  var toggle = root.querySelector('[data-libby-toggle]');
+  var panel = root.querySelector('#libby-panel');
+  var closeBtn = root.querySelector('[data-libby-close]');
+  if (!toggle || !panel) return;
+
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) {
+      var first = panel.querySelector('a');
+      if (first) first.focus({ preventScroll: true });
+    }
+  }
+  setOpen(false);
+
+  toggle.addEventListener('click', function () {
+    setOpen(panel.hidden);
+  });
+  if (closeBtn) closeBtn.addEventListener('click', function () {
+    setOpen(false);
+    toggle.focus({ preventScroll: true });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !panel.hidden) {
+      setOpen(false);
+      toggle.focus({ preventScroll: true });
+    }
+  });
+  document.addEventListener('click', function (e) {
+    if (!panel.hidden && !root.contains(e.target)) setOpen(false);
+  });
+})();
