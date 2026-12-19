@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BizLibrary — Modern Workplace Learning, AI Roleplay & Enterprise APIs</title>
+  <meta name="description" content="One platform to reduce risk, ramp faster, and build leaders with 13,000+ courses, BizReady AI roleplay, and open Content & SCIM 2.0 APIs.">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Catamaran:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img class="wm" src="assets/bzl-wordmark.svg" alt="BizLibrary"></a>
+    <nav class="nav-links" aria-label="Primary">
+      <div class="nav-item">
+        <button type="button" class="nav-trigger active" aria-expanded="false">Platform <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></button>
+        <div class="dropdown">
+          <div class="dd-group-title">BizLibrary Platform</div>
+          <a class="dd-link" href="products/bizlms.html"><b>BizLMS</b><span>Enterprise LMS, automated compliance &amp; analytics</span></a>
+          <a class="dd-link" href="products/bizready.html"><b>BizReady</b><span>AI roleplay grounded in your playbooks</span></a>
+          <a class="dd-link" href="products/content-libraries.html"><b>Content Libraries</b><span>13,000+ expert micro-learning courses</span></a>
+          <a class="dd-link" href="products/bizskills.html"><b>BizSkills</b><span>1,500+ skills mapped to 500+ job roles</span></a>
+          <a class="dd-link" href="products/bizai.html"><b>BizAI</b><span>Practical AI for learning paths &amp; coaching</span></a>
+        </div>
+      </div>
+
+      <div class="nav-item">
+        <button type="button" class="nav-trigger" aria-expanded="false">Solutions <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></button>
+        <div class="dropdown wide">
+          <div>
+            <div class="dd-group-title">By Use Case</div>
+            <a class="dd-link" href="solutions/compliance.html"><b>Compliance &amp; Risk</b><span>Automated tracking and 30-second audit reports</span></a>
+            <a class="dd-link" href="solutions/onboarding.html"><b>Employee Onboarding</b><span>Structured ramp paths from day one</span></a>
+            <a class="dd-link" href="solutions/leadership.html"><b>Leadership Development</b><span>Turn first-time managers into coaches</span></a>
+            <a class="dd-link" href="solutions/sales-enablement.html"><b>Sales Enablement</b><span>Playbook practice before live buyer calls</span></a>
+            <a class="dd-link" href="solutions/upskilling.html"><b>Workforce Upskilling</b><span>Close role-specific skill gaps at scale</span></a>
+          </div>
+          <div>
+            <div class="dd-group-title">By Industry</div>
+            <a class="dd-link" href="industries/manufacturing.html"><b>Manufacturing</b><span>Safety, OSHA &amp; frontline shift readiness</span></a>
+            <a class="dd-link" href="industries/healthcare.html"><b>Healthcare</b><span>Clinical &amp; non-clinical compliance and care</span></a>
+            <a class="dd-link" href="industries/financial-services.html"><b>Financial Services</b><span>Regulatory rigor and advisory coaching</span></a>
+            <a class="dd-link" href="industries/retail.html"><b>Retail &amp; Hospitality</b><span>Fast associate ramp and store leadership</span></a>
+            <a class="dd-link" href="industries/public-sector.html"><b>Public Sector &amp; Construction</b><span>Field safety, compliance &amp; public leadership</span></a>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-link" href="products/bizready.html">BizReady</a>
+      <a class="nav-link" href="developers/index.html">Developers</a>
+      <a class="nav-link" href="customers/index.html">Customers</a>
+      <a class="nav-link" href="pricing.html">Pricing</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="signin" href="contact.html#support">Sign in</a>
+      <a class="btn" href="demo.html">Request a Demo</a>
+    </div>
+
+    <button type="button" class="menu-btn" aria-label="Open navigation menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="drawer-backdrop" aria-hidden="true"></div>
+<aside class="drawer" aria-label="Mobile navigation">
+  <div class="drawer-head">
+    <a class="brand" href="index.html"><img class="wm" src="assets/bzl-wordmark.svg" alt="BizLibrary"></a>
+    <button type="button" class="drawer-close" aria-label="Close navigation menu">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body">
+    <div class="drawer-acc open">
+      <button type="button" class="drawer-acc-btn">Platform <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></button>
+      <div class="drawer-acc-panel">
+        <a class="drawer-sub-link" href="products/bizlms.html">BizLMS</a>
+        <a class="drawer-sub-link" href="products/bizready.html">BizReady AI Roleplay</a>
+        <a class="drawer-sub-link" href="products/content-libraries.html">Content Libraries</a>
+        <a class="drawer-sub-link" href="products/bizskills.html">BizSkills</a>
+        <a class="drawer-sub-link" href="products/bizai.html">BizAI</a>
+      </div>
+    </div>
+    <div class="drawer-acc">
+      <button type="button" class="drawer-acc-btn">Solutions <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6l4 4 4-4"/></svg></button>
+      <div class="drawer-acc-panel">
+        <div class="drawer-sub-label">Use Cases</div>
+        <a class="drawer-sub-link" href="solutions/compliance.html">Compliance &amp; Risk</a>
+        <a class="drawer-sub-link" href="solutions/onboarding.html">Employee Onboarding</a>
+        <a class="drawer-sub-link" href="solutions/leadership.html">Leadership Development</a>
+        <a class="drawer-sub-link" href="solutions/sales-enablement.html">Sales Enablement</a>
+        <a class="drawer-sub-link" href="solutions/upskilling.html">Workforce Upskilling</a>
+        <div class="drawer-sub-label">Industries</div>
+        <a class="drawer-sub-link" href="industries/manufacturing.html">Manufacturing</a>
+        <a class="drawer-sub-link" href="industries/healthcare.html">Healthcare</a>
+        <a class="drawer-sub-link" href="industries/financial-services.html">Financial Services</a>
+        <a class="drawer-sub-link" href="industries/retail.html">Retail &amp; Hospitality</a>
+        <a class="drawer-sub-link" href="industries/public-sector.html">Public Sector &amp; Construction</a>
+      </div>
+    </div>
+    <a class="drawer-direct" href="products/bizready.html">BizReady</a>
+    <a class="drawer-direct" href="developers/index.html">Developers &amp; APIs</a>
+    <a class="drawer-direct" href="customers/index.html">Customers</a>
+    <a class="drawer-direct" href="pricing.html">Pricing</a>
+    <a class="drawer-direct" href="why-bizlibrary.html">Why BizLibrary</a>
+    <a class="drawer-direct" href="contact.html">Contact</a>
+  </div>
+  <div class="drawer-foot">
+    <a class="btn" href="demo.html">Request a Demo</a>
+    <a class="btn ghost-light" href="contact.html#support">Client Support &amp; Sign in</a>
+  </div>
+</aside>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">The Modern Workplace Learning Platform</div>
+    <h1>One platform to reduce risk, ramp faster, and build leaders.</h1>
+    <p class="sub">Bring 13,000+ micro-learning courses, AI roleplay practice, and enterprise analytics together in one system your whole team will actually use.</p>
+    <div class="cta-row">
+      <a class="btn lg" href="demo.html">Request a Demo</a>
+      <a class="quiet" href="products/bizready.html">See BizReady in action <span class="arrow">→</span></a>
+    </div>
+    <div class="trust-strip">
+      <b>G2 Leader, Enterprise · Fall 2026</b>
+      <span class="dot"></span>
+      <span>Dedicated Client Experience Manager for every client</span>
+    </div>
+
+    <div class="stage-outer">
+      <div class="stage-window">
+        <div class="stage-chrome">
+          <div class="chrome-lights"><i></i><i></i><i></i></div>
+          <div class="chrome-url">app.bizlibrary.com/team-readiness</div>
+          <div style="width:44px"></div>
+        </div>
+        <div class="app-shell">
+          <aside class="app-side">
+            <div class="sl"><img src="assets/bzl-wordmark.svg" alt="BizLibrary"></div>
+            <div class="sitem on"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Team Readiness</div>
+            <div class="sitem"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h7"/></svg>Learning Paths</div>
+            <div class="sitem"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M10 9l5 2.5-5 2.5z"/></svg>Content Library</div>
+            <div class="sitem"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>BizReady</div>
+            <div class="grp">MANAGE</div>
+            <div class="sitem"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.2 3.2 0 0 1 0 7"/></svg>People</div>
+            <div class="sitem"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Compliance</div>
+            <div class="sitem"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Reports</div>
+            <div class="me"><div class="av">SM</div><div>Sarah M.<br><span style="color:var(--muted);font-size:11px;font-weight:500">HR Director</span></div></div>
+          </aside>
+          <div class="app-main">
+            <div class="mtop">
+              <div>
+                <h3>Team Readiness</h3>
+                <div class="d">All teams · Q4 2026 · 248 learners</div>
+              </div>
+              <div class="seg"><span class="on">Overview</span><span>By role</span><span>By location</span></div>
+            </div>
+            <div class="app-grid">
+              <div>
+                <div class="kpis">
+                  <div class="kpi"><div class="l">Required training complete</div><div class="v">96%</div><div class="t">↑ 4 pts vs last quarter</div></div>
+                  <div class="kpi"><div class="l">Active learning paths</div><div class="v">38</div><div class="t">12 roles covered</div></div>
+                  <div class="kpi"><div class="l">Overdue assignments</div><div class="v">7</div><div class="t">↓ from 21</div></div>
+                </div>
+                <div class="app-panel">
+                  <div class="ph"><b>Active learning paths</b><a href="products/bizlms.html"><span>View platform →</span></a></div>
+                  <div class="prow"><div><div class="n">New Manager Foundations</div><div class="s">Leadership · 42 learners</div></div><div class="bar"><i style="width:88%"></i></div><div class="pct">88%</div><div class="st">On track</div></div>
+                  <div class="prow"><div><div class="n">Annual Workplace Compliance</div><div class="s">Compliance · 248 learners</div></div><div class="bar"><i style="width:97%"></i></div><div class="pct">97%</div><div class="st">On track</div></div>
+                  <div class="prow"><div><div class="n">Enterprise Discovery &amp; Value</div><div class="s">Sales · 36 learners</div></div><div class="bar"><i style="width:84%"></i></div><div class="pct">84%</div><div class="st">On track</div></div>
+                  <div class="prow"><div><div class="n">Day-1 Onboarding Track</div><div class="s">All hires · 19 learners</div></div><div class="bar"><i style="width:92%"></i></div><div class="pct">92%</div><div class="st">On track</div></div>
+                </div>
+              </div>
+              <div>
+                <div class="score-card">
+                  <div class="l">BizReady · Readiness Score</div>
+                  <div class="ring">
+                    <svg width="84" height="84" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="40" stroke="rgba(218,228,231,.18)" stroke-width="8" fill="none"/><circle cx="48" cy="48" r="40" stroke="#00AB3F" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="211 251" transform="rotate(-90 48 48)"/><text x="48" y="55" text-anchor="middle" fill="#fff" font-family="Catamaran" font-weight="800" font-size="26">84</text></svg>
+                    <div class="cap">Performance Coaching<br><b>Ready</b> · 3 of 4 scenarios passed</div>
+                  </div>
+                  <div class="sk">
+                    <div class="skr"><span>Empathy &amp; clarity</span><span style="color:#fff">94%</span><div class="bar"><i style="width:94%"></i></div></div>
+                    <div class="skr"><span>Policy alignment</span><span style="color:#fff">91%</span><div class="bar"><i style="width:91%"></i></div></div>
+                    <div class="skr"><span>Next-step clarity</span><span style="color:#fff">78%</span><div class="bar"><i style="width:78%"></i></div></div>
+                  </div>
+                </div>
+                <div class="chart-card">
+                  <div class="ph2"><b>Skill gap by role</b><span>Target 85%</span></div>
+                  <svg width="100%" height="110" viewBox="0 0 262 124" style="margin-top:6px" aria-hidden="true">
+                    <line x1="0" y1="100" x2="262" y2="100" stroke="#DAE4E7"/>
+                    <line x1="0" y1="28" x2="262" y2="28" stroke="#00AB3F" stroke-dasharray="3 4" opacity=".7"/>
+                    <rect x="14" y="34" width="30" height="66" rx="4" fill="#1C4A53"/>
+                    <rect x="66" y="46" width="30" height="54" rx="4" fill="#1C4A53"/>
+                    <rect x="118" y="24" width="30" height="76" rx="4" fill="#00AB3F"/>
+                    <rect x="170" y="54" width="30" height="46" rx="4" fill="#1C4A53"/>
+                    <rect x="222" y="38" width="30" height="62" rx="4" fill="#1C4A53"/>
+                    <g font-family="Open Sans" font-size="10" fill="#5C708A" text-anchor="middle"><text x="29" y="117">Mgr</text><text x="81" y="117">Sales</text><text x="133" y="117">HR</text><text x="185" y="117">Ops</text><text x="237" y="117">Lead</text></g>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="rail">
+  <div class="wrap">
+    <div class="metric"><div class="v">13,000<em>+</em></div><div class="k">Curated courses</div></div><div class="metric"><div class="v">500<em>+</em></div><div class="k">Job roles mapped</div></div><div class="metric"><div class="v">1,500<em>+</em></div><div class="k">Workplace skills</div></div>
+    <div class="rail-quote">
+      <p>“We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.”</p>
+      <cite>Michelle M. · Director of Training &amp; Development</cite>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="ch-head">
+      <div>
+        <div class="eyebrow">01 · Curated Content Library</div>
+        <h2>Training employees actually complete.</h2>
+      </div>
+      <div>
+        <p>13,000+ expert-authored micro-learning courses across compliance, leadership, safety, and workplace skills—refreshed often, so your content never feels dated.</p>
+        <a class="link" href="products/content-libraries.html">Browse the content library →</a>
+      </div>
+    </div>
+
+    <div class="lib-box" data-filter-group>
+      <div class="lib-top">
+        <div class="pill-tabs">
+          <button type="button" class="pill-tab on" data-filter-tab="all">All</button>
+          <button type="button" class="pill-tab" data-filter-tab="leadership">Leadership</button>
+          <button type="button" class="pill-tab" data-filter-tab="compliance">Compliance</button>
+          <button type="button" class="pill-tab" data-filter-tab="hr">HR</button>
+          <button type="button" class="pill-tab" data-filter-tab="sales">Sales</button>
+        </div>
+        <div class="lib-search">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8AA0AA" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" placeholder="Filter featured courses..." aria-label="Filter featured courses" data-filter-search>
+        </div>
+      </div>
+      <div class="lessons-grid">
+        <div class="lesson-card" data-filter-item data-category="leadership">
+          <div class="lesson-thumb" style="background:var(--mint)"><span class="cat" style="color:var(--green)">Leadership</span><div class="tt" style="color:var(--teal)">Coaching for<br>Performance</div><div class="play" style="background:var(--teal)"><svg width="10" height="12" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="#fff"/></svg></div></div>
+          <div class="lesson-meta"><div class="series">New Manager Series · Lesson 2 of 6</div><div class="row"><span class="fmt">Micro-video</span><span class="pill">5 min</span></div></div>
+        </div>
+        <div class="lesson-card" data-filter-item data-category="compliance">
+          <div class="lesson-thumb" style="background:var(--teal)"><span class="cat" style="color:#7FE0A3">Compliance</span><div class="tt" style="color:#fff">Preventing<br>Workplace Harassment</div><div class="play" style="background:#fff"><svg width="10" height="12" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="#1C4A53"/></svg></div></div>
+          <div class="lesson-meta"><div class="series">Annual Compliance · Required</div><div class="row"><span class="fmt">Micro-video + quiz</span><span class="pill">7 min</span></div></div>
+        </div>
+        <div class="lesson-card" data-filter-item data-category="hr">
+          <div class="lesson-thumb" style="background:var(--mint2)"><span class="cat" style="color:var(--teal)">HR</span><div class="tt" style="color:var(--teal)">Difficult<br>Conversations</div><div class="play" style="background:var(--teal)"><svg width="10" height="12" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="#fff"/></svg></div></div>
+          <div class="lesson-meta"><div class="series">People Leadership · Lesson 4</div><div class="row"><span class="fmt">Micro-video</span><span class="pill">6 min</span></div></div>
+        </div>
+        <div class="lesson-card" data-filter-item data-category="sales">
+          <div class="lesson-thumb" style="background:var(--midnight)"><span class="cat" style="color:#7FE0A3">Sales</span><div class="tt" style="color:#fff">Handling Price<br>Objections</div><div class="play" style="background:var(--sig)"><svg width="10" height="12" viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z" fill="#0B2A1A"/></svg></div></div>
+          <div class="lesson-meta"><div class="series">Sales Enablement · Lesson 3</div><div class="row"><span class="fmt">Micro-video + practice</span><span class="pill">5 min</span></div></div>
+        </div>
+      </div>
+      <div class="lib-foot">
+        <span data-filter-count>Showing 4 of 4 featured items</span>
+        <span>Available in SCORM 1.2 · AICC · xAPI · Content API v1.1</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="eyebrow on-dark">02 · BizReady AI Roleplay</div>
+        <h2>Practice the conversation before it happens.</h2>
+        <p>Learners rehearse real workplace conversations with an AI persona grounded in your company playbooks, then get instant, objective coaching and a readiness score.</p>
+        <div class="cta-row left">
+          <a class="btn lg" href="products/bizready.html#roleplay-studio">Try the 60-Second Roleplay</a>
+          <a class="quiet white" href="products/bizready.html">Explore BizReady <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="code-card" style="background:#122A34">
+        <div class="h"><span style="color:#fff;font-weight:600">BizReady · Performance Coaching</span><span class="ok">Readiness 86/100</span></div>
+        <div style="padding:20px;display:flex;flex-direction:column;gap:12px">
+          <div class="bub ai" style="max-width:100%"><span class="who">Maya Chen · AI Persona</span>Honestly, I felt blindsided in the team meeting. Nobody told me the account was moving.</div>
+          <div class="bub me" style="max-width:100%"><span class="who">You · Learner</span>I hear you, Maya. I should have told you directly before the meeting—can we walk through what happened?</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding-top:8px;border-top:1px solid var(--line-dark);font-family:var(--mono);font-size:11.5px;color:#DAE4E7">
+            <div><span style="color:#7FE0A3;display:block;font-weight:700">94%</span>Empathy</div>
+            <div><span style="color:#7FE0A3;display:block;font-weight:700">88%</span>Ownership</div>
+            <div><span style="color:#7FE0A3;display:block;font-weight:700">Passed</span>Policy Check</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="eyebrow">03 · Open Enterprise APIs</div>
+        <h2>Built to fit your learning and identity stack.</h2>
+        <p>Sync licensed courses into any LMS via Content API v1.1 and automate Users, Groups, and Training History with SCIM API v1.2—no manual exports.</p>
+        <div class="mini-apis">
+          <div class="mini-api"><b>Content API v1.1</b><span>Catalog search, metadata sync, and secure SCORM/xAPI launch tokens.</span></div>
+          <div class="mini-api"><b>SCIM API v1.2</b><span>Automated Users, Groups, and learner Training History queries.</span></div>
+        </div>
+        <a class="link" href="developers/index.html">Explore the Developers portal →</a>
+      </div>
+      <div class="code-card">
+        <div class="h"><span class="get">GET</span><span class="m">/{billing_id}/courses?size=2</span><span class="ok">200 OK</span></div>
+        <pre><span class="c">{</span>
+  <span class="k">"data"</span>: [
+    <span class="c">{</span>
+      <span class="k">"type"</span>: <span class="s">"courses"</span>,
+      <span class="k">"id"</span>: <span class="s">"SVL_100000"</span>,
+      <span class="k">"attributes"</span>: <span class="c">{</span>
+        <span class="k">"code"</span>: <span class="s">"SVL_100000"</span>,
+        <span class="k">"title"</span>: <span class="s">"Coaching for Performance"</span>,
+        <span class="k">"content_type"</span>: <span class="s">"Video Lesson"</span>,
+        <span class="k">"duration"</span>: <span class="n">5</span>
+      <span class="c">}</span>
+    <span class="c">}</span>
+  ]
+<span class="c">}</span></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section canvas">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="eyebrow">Built for your priorities</div>
+      <h2>Proven across use cases and industries.</h2>
+      <p>Start with the outcome that matters most this quarter—and expand on one unified platform.</p>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <span class="tag">Use Case</span>
+        <h3>Compliance &amp; Risk</h3>
+        <p>Automate annual renewals, role-based assignments, and 30-second audit reporting across every location.</p>
+        <a class="card-link" href="solutions/compliance.html">Explore Compliance →</a>
+      </div>
+      <div class="card">
+        <span class="tag">Use Case</span>
+        <h3>Leadership Development</h3>
+        <p>Pair short micro-lessons with BizReady AI roleplay so new managers practice tough conversations safely.</p>
+        <a class="card-link" href="solutions/leadership.html">Explore Leadership →</a>
+      </div>
+      <div class="card">
+        <span class="tag">Industry</span>
+        <h3>Manufacturing &amp; Frontline</h3>
+        <p>Shift-friendly 5-minute safety, OSHA, and supervisor coaching built for plants and distributed teams.</p>
+        <a class="card-link" href="industries/manufacturing.html">Explore Manufacturing →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close-cta">
+  <div class="wrap">
+    <h2>See BizLibrary built around your team.</h2>
+    <p>A 20-minute personalized demo with a specialist who knows your industry.</p>
+    <form class="close-form" data-close-form action="demo.html">
+      <input type="email" name="email" placeholder="Work email" aria-label="Work email" required>
+      <button type="submit" class="btn lg">Request a Demo</button>
+    </form>
+    <div class="alt">Prefer to explore first? <a href="products/bizready.html">Try the interactive BizReady demo →</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand light" href="index.html"><img class="mark" src="assets/mark.svg" alt=""><span>BizLibrary</span></a>
+        <p>Workplace learning, AI roleplay readiness, and open enterprise APIs—backed by a Dedicated Client Experience Manager for every client.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="products/bizlms.html">BizLMS</a>
+        <a href="products/bizready.html">BizReady</a>
+        <a href="products/content-libraries.html">Content Libraries</a>
+        <a href="products/bizskills.html">BizSkills</a>
+        <a href="products/bizai.html">BizAI</a>
+      </div>
+      <div class="footer-col">
+        <h4>Use Cases</h4>
+        <a href="solutions/compliance.html">Compliance &amp; Risk</a>
+        <a href="solutions/onboarding.html">Onboarding</a>
+        <a href="solutions/leadership.html">Leadership</a>
+        <a href="solutions/sales-enablement.html">Sales Enablement</a>
+        <a href="solutions/upskilling.html">Upskilling</a>
+      </div>
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <a href="industries/manufacturing.html">Manufacturing</a>
+        <a href="industries/healthcare.html">Healthcare</a>
+        <a href="industries/financial-services.html">Financial Services</a>
+        <a href="industries/retail.html">Retail &amp; Hospitality</a>
+        <a href="industries/public-sector.html">Public Sector</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company &amp; APIs</h4>
+        <a href="developers/index.html">Developers Portal</a>
+        <a href="customers/index.html">Customer Stories</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="why-bizlibrary.html">Why BizLibrary</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 BizLibrary · All rights reserved.</div>
+      <div style="display:flex;gap:20px;flex-wrap:wrap">
+        <a href="https://content-api.bizlibrary.com/latest/document/index.html" target="_blank" rel="noopener">Content API Docs</a>
+        <a href="https://scim-api.bizlibrary.com/prod/about/index.html?urls.primaryName=scim-api-dev" target="_blank" rel="noopener">SCIM API Docs</a>
+        <a href="contact.html">Legal &amp; Privacy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-sticky-cta" aria-label="Quick actions">
+  <div class="inner">
+      <a class="btn" href="demo.html">Request a Demo</a>
+    </div>
+</div>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
