@@ -9,11 +9,11 @@ def build_core_pages():
     home_body = f'''
 <section class="hero">
   <div class="wrap">
-    <div class="eyebrow">The Modern Workplace Learning Platform</div>
-    <h1>One platform to reduce risk, ramp faster, and build leaders.</h1>
-    <p class="sub">Bring 13,000+ micro-learning courses, AI roleplay practice, and enterprise analytics together in one system your whole team will actually use.</p>
+    <div class="eyebrow">Learning Management System</div>
+    <h1>One Platform to Reduce Risk, Ramp Faster, and Build Leaders</h1>
+    <p class="sub">Stop stitching together vendors. BizLibrary gives you compliance, onboarding, and development in one place so you can focus on people, not tools.</p>
     <div class="cta-row">
-      <a class="btn lg" href="demo.html">Request a Demo</a>
+      <a class="btn lg" href="demo.html">Book a Personalized Demo</a>
       <a class="quiet" href="products/bizready.html">See BizReady in action <span class="arrow">→</span></a>
     </div>
     <div class="trust-strip">
@@ -101,12 +101,12 @@ def build_core_pages():
 </section>
 
 {proof_rail(
-    [("13,000<em>+</em>", "Curated courses"), ("500<em>+</em>", "Job roles mapped"), ("1,500<em>+</em>", "Workplace skills")],
-    "We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
-    "Michelle M. · Director of Training &amp; Development"
+    [("$800K", "Risk Mitigated · Manufacturing · 100-249 employees"), ("33%", "Productivity Improvement · Healthcare · 500-999 employees"), ("70%", "Internal Promotions · Financial Services · 250-499 employees")],
+    "As a one-person HR department, I needed something that could run without me babysitting it. BizLibrary lets me set up training, assign it, and move on to the 47 other things on my plate. It's been a game-changer.",
+    "Hannah M. · HR Manager (Team of One)"
 )}
 
-{logo_bar("", "Trusted by teams at")}
+{logo_bar("", "Trusted by small HR teams doing big things")}
 
 <section class="section">
   <div class="wrap">
@@ -116,8 +116,8 @@ def build_core_pages():
         <h2>Training employees actually complete.</h2>
       </div>
       <div>
-        <p>13,000+ expert-authored micro-learning courses across compliance, leadership, safety, and workplace skills—refreshed often, so your content never feels dated.</p>
-        <a class="link" href="products/content-libraries.html">Browse the content library →</a>
+        <p>Fresh, relevant training paired with practice exercises and feedback tools that reinforce learning and show up on the job. It's not just content, it's a complete learning experience.</p>
+        <a class="link" href="products/content-libraries.html">Browse Our Content →</a>
       </div>
     </div>
 
@@ -165,12 +165,12 @@ def build_core_pages():
   <div class="wrap">
     <div class="split">
       <div>
-        <div class="eyebrow on-dark">02 · BizReady AI Roleplay</div>
-        <h2>Practice the conversation before it happens.</h2>
-        <p>Learners rehearse real workplace conversations with an AI persona grounded in your company playbooks, then get instant, objective coaching and a readiness score.</p>
+        <div class="eyebrow on-dark">AI-Powered Solutions</div>
+        <h2>AI that gives you time back every day</h2>
+        <p>Smart content recommendations, custom content creation, practice roleplays, and multi-language support, all powered by AI so your team gets the right training without the manual work.</p>
         <div class="cta-row left">
           <a class="btn lg" href="products/bizready.html#roleplay-studio">Try the 60-Second Roleplay</a>
-          <a class="quiet white" href="products/bizready.html">Explore BizReady <span class="arrow">→</span></a>
+          <a class="quiet white" href="products/bizai.html">See Our Full Solution <span class="arrow">→</span></a>
         </div>
       </div>
       <div class="code-card" style="background:#122A34">
@@ -226,10 +226,10 @@ def build_core_pages():
 <section class="section trust-band">
   <div class="wrap trust-split">
     <div>
-      <div class="eyebrow">Proof you can check</div>
-      <h2>Recognized by the teams who use learning platforms every day.</h2>
-      <p>BizLibrary is reviewed by HR and L&amp;D leaders on G2, and every client is paired with a Dedicated Client Experience Manager.</p>
-      <a class="link" href="customers/index.html">Read customer outcomes →</a>
+      <div class="eyebrow">Why BizLibrary</div>
+      <h2>The partner that makes you look like a superstar</h2>
+      <p>Most platforms hand you tools and walk away. We give you a system, a strategy, and a dedicated team so training actually works and your exec team takes notice.</p>
+      <a class="link" href="why-bizlibrary.html">Why BizLibrary →</a>
     </div>
     {g2_badges("")}
   </div>
@@ -238,34 +238,33 @@ def build_core_pages():
 <section class="section canvas">
   <div class="wrap">
     <div class="sec-center">
-      <div class="eyebrow">Built for your priorities</div>
-      <h2>Proven across use cases and industries.</h2>
-      <p>Start with the outcome that matters most this quarter—and expand on one unified platform.</p>
+      <div class="eyebrow">BizLibrary</div>
+      <h2>...powering mission-critical people development</h2>
     </div>
     <div class="card-grid">
       <div class="card">
         <span class="tag">Use Case</span>
-        <h3>Compliance &amp; Risk</h3>
-        <p>Automate annual renewals, role-based assignments, and 30-second audit reporting across every location.</p>
+        <h3>Compliance &amp; Risk Mitigation</h3>
+        <p>Run compliance programs that don't just check boxes – they change behavior.</p>
         <a class="card-link" href="solutions/compliance.html">Explore Compliance →</a>
       </div>
       <div class="card">
         <span class="tag">Use Case</span>
         <h3>Leadership Development</h3>
-        <p>Pair short micro-lessons with BizReady AI roleplay so new managers practice tough conversations safely.</p>
+        <p>Create leaders that turn team eye-rolls into "I'm in."</p>
         <a class="card-link" href="solutions/leadership.html">Explore Leadership →</a>
       </div>
       <div class="card">
-        <span class="tag">Industry</span>
-        <h3>Manufacturing &amp; Frontline</h3>
-        <p>Shift-friendly 5-minute safety, OSHA, and supervisor coaching built for plants and distributed teams.</p>
-        <a class="card-link" href="industries/manufacturing.html">Explore Manufacturing →</a>
+        <span class="tag">Use Case</span>
+        <h3>Upskilling &amp; Reskilling</h3>
+        <p>Upskill &amp; reskill learners at the speed of light without the admin acrobatics.</p>
+        <a class="card-link" href="solutions/upskilling.html">Explore Upskilling →</a>
       </div>
     </div>
   </div>
 </section>
 
-{closing_cta("")}
+{closing_cta("", heading="Small team. Big impact. Let's make it happen.", sub="Join thousands of growing companies that trust BizLibrary to power their people. Launch in days — not months — with a team that has your back.")}
 '''
     pages["index.html"] = render_page(
         title="BizLibrary — Modern Workplace Learning, AI Roleplay & Enterprise APIs",
@@ -281,9 +280,9 @@ def build_core_pages():
   <div class="wrap">
     <div class="demo-split">
       <div>
-        <div class="eyebrow">Request a Personalized Demo</div>
-        <h1 style="font-size:clamp(34px,4vw,52px);font-weight:800;margin-top:14px">See BizLibrary built around your team.</h1>
-        <p style="font-size:17.5px;margin-top:18px;color:var(--ink)">No generic slide deck. In 20 minutes, we walk through your compliance workflows, show a live BizReady roleplay using your scenario, and answer technical questions on Content API and SCIM 2.0.</p>
+        <div class="eyebrow">Book a Demo</div>
+        <h1 style="font-size:clamp(34px,4vw,52px);font-weight:800;margin-top:14px">Reduce Risk, Build Skills &amp; Prove Impact. All in One Place.</h1>
+        <p style="font-size:17.5px;margin-top:18px;color:var(--ink)">Speak with a learning expert today.</p>
 
         <div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:10px">
           <span class="badge">G2 Leader, Enterprise · Fall 2026</span>
@@ -292,18 +291,19 @@ def build_core_pages():
 
         {g2_badges("", "Rated by customers on G2", "compact")}
 
-        <h3 style="font-size:22px;margin-top:34px">What happens in your 20-minute demo</h3>
+        <h3 style="font-size:22px;margin-top:34px">What to Expect After Filling Out This Form...</h3>
         <ul class="timeline">
-          <li><b>01 · Align on your priority (5 min)</b><span>Share your learner count, key compliance or ramp goals, and current HRIS/LMS stack.</span></li>
-          <li><b>02 · Live platform &amp; BizReady walkthrough (10 min)</b><span>See automated assignments, 30-second audit reports, and a live AI roleplay scored against a real rubric.</span></li>
-          <li><b>03 · Rollout &amp; licensing plan (5 min)</b><span>Leave with a clear implementation timeline, API integration path if needed, and tailored seat options.</span></li>
+          <li><b>01</b><span>We'll schedule a call to learn more about your unique training priorities and how BizLibrary can support your goals - No obligation required</span></li>
+          <li><b>02</b><span>A BizLibrary Solution Expert will lead you through a personalized demo of our training solution, from platform to content</span></li>
+          <li><b>03</b><span>You'll receive immediate access to a curated playlist to share with your team, including key topics and learning styles</span></li>
+          <li><b>04</b><span>BizLibrary will help your team launch in 45 days or less with white-glove implementation and ongoing support</span></li>
         </ul>
       </div>
 
       <div class="form-card">
         <form data-interactive-form="demo-confirm">
-          <h2 style="font-size:28px;margin-bottom:6px">Book your walkthrough</h2>
-          <p style="font-size:14px;color:var(--muted);margin-bottom:22px">We respond within one business day—no auto-dialers, no spam.</p>
+          <h2 style="font-size:28px;margin-bottom:6px">Book a Demo</h2>
+          <p style="font-size:14px;color:var(--muted);margin-bottom:22px">Submit your email and a learning expert will reach out within one business day.</p>
           <div class="form-grid">
             <div class="field"><label for="d-name">Full name</label><input id="d-name" name="name" type="text" placeholder="Jordan Taylor" required></div>
             <div class="field"><label for="d-email">Work email</label><input id="d-email" name="email" type="email" placeholder="jordan@company.com" required></div>
@@ -346,12 +346,12 @@ def build_core_pages():
   </div>
 </section>
 
-{logo_bar("", "Trusted by teams at")}
+{logo_bar("", "Trusted by 4,000+ organizations worldwide")}
 
 {proof_rail(
-    [("13,000<em>+</em>", "Curated courses"), ("30 sec", "Audit report pull"), ("1:1", "Dedicated CXM")],
-    "We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
-    "Michelle M. · Director of Training &amp; Development"
+    [("$800K", "Risk Mitigated · Compliance training that keeps people safe and your org protected."), ("25%", "More Internal Promotions · Upskilling and leadership development that grows your next generation of leaders."), ("+56", "Point Skill Jump · Monthly, measurable skill growth your leaders can actually see.")],
+    "BizLibrary fan since 2018! BizLibrary is constantly growing with the industry! The off-the-shelf content is new every week, and we've never had a problem pulling course records for audit purposes. It's very easy from the learner perspective as well. Plus, having a dedicated client relations manager is very helpful -- we always have a specific person to reach out to if we have any questions or run into any trouble.",
+    "Michelle M. · Director of T&amp;D"
 )}
 '''
     pages["demo.html"] = render_page(
@@ -451,33 +451,64 @@ def build_core_pages():
 <section class="hero compact">
   <div class="wrap">
     <div class="eyebrow">Why BizLibrary</div>
-    <h1>Substance, service, and measurable readiness.</h1>
-    <p class="sub">Organizations choose BizLibrary when they want a learning partner that actually ships outcomes—combining curated micro-learning, AI practice, open APIs, and real human partnership.</p>
+    <h1>Employee training software that helps small teams do big things.</h1>
+    <p class="sub">Stay compliant and build skills without adding another full-time job to your plate. BizLibrary combines an easy-to-use platform, built-in content, and real support so you can launch training faster and prove that it's working.</p>
     <div class="cta-row">
-      <a class="btn lg" href="demo.html">Request a Demo</a>
-      <a class="quiet" href="customers/index.html">Read customer outcomes <span class="arrow">→</span></a>
+      <a class="btn lg" href="demo.html">Book a Demo</a>
+      <a class="quiet" href="customers/index.html">Success stories <span class="arrow">→</span></a>
+    </div>
+    <div class="trust-strip">
+      <b>Trusted by 4,000+ organizations across manufacturing, healthcare, food service, and more.</b>
     </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <div class="steps-grid">
-      <div class="step">
-        <div class="n">01 · CONTENT QUALITY</div>
-        <h3>Curated for completion</h3>
-        <p>Short, practical micro-video lessons across 13,000+ titles—kept current so compliance, safety, and leadership training stay engaging year after year.</p>
-      </div>
-      <div class="step">
-        <div class="n">02 · PRACTICE, NOT JUST VIEWS</div>
-        <h3>BizReady closes the gap</h3>
-        <p>Watching a video is step one. BizReady lets managers and reps rehearse tough conversations against your own playbooks before they go live.</p>
-      </div>
-      <div class="step">
-        <div class="n">03 · REAL PARTNERSHIP</div>
-        <h3>A Dedicated CXM for every client</h3>
-        <p>Every BizLibrary organization gets a Dedicated Client Experience Manager who helps design launch plans, map roles, and prove executive ROI.</p>
-      </div>
+    <div class="sec-center">
+      <div class="eyebrow">Built for lean teams</div>
+      <h2>For the HR team of one holding a clipboard in each hand</h2>
+      <p>You're managing onboarding, keeping up with OSHA requirements, fielding manager complaints, and somehow also supposed to build a learning culture. We see you. BizLibrary is built for exactly this – a platform and a content library that does the heavy lifting so you don't have to.</p>
+    </div>
+    <div class="card-grid" style="margin-top:36px">
+      <div class="card"><h3>Employee training that's ready on day one</h3><p>Skip the months of content-building and sending RFPs. Our library of thousands of short-form courses covers compliance, safety, leadership, and soft skills – ready to assign the moment you log in.</p></div>
+      <div class="card"><h3>Reporting you can hand to your boss</h3><p>Track completion rates, engagement, and progress without living in spreadsheets. When audit season hits, your records are already in order.</p></div>
+      <div class="card"><h3>Automation that runs the admin for you</h3><p>Set up recurring assignments, automatic reminders, and enrollment rules once – and let the platform handle the follow-through. Your to-do list just got shorter.</p></div>
+      <div class="card"><h3>Flexible enough for your whole workforce</h3><p>Whether your people are at a desk, on a plant floor, or behind a counter, training needs to meet them where they are. Our platform supports desktop and mobile delivery so no one gets left out.</p></div>
+      <div class="card"><h3>Prove the ROI without playing detective</h3><p>Need to justify the training budget? With built-in analytics and outcome tracking, you'll have the data to show what's working – and what's moving the needle on retention, safety, and performance.</p></div>
+      <div class="card"><h3>A partner, not just a platform</h3><p>You get more than software. BizLibrary customers have access to dedicated support, strategic guidance, and a team that actually wants your training program to succeed.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section canvas">
+  <div class="wrap">
+    <div class="sec-center">
+      <h2>What's the best employee training platform for busy HR teams?</h2>
+      <p>The best employee training platform for busy HR teams brings the essentials together: built-in content, easy assignments, automated reminders, and clear reporting.</p>
+    </div>
+    <div class="card-grid" style="margin-top:36px">
+      <div class="card"><span class="tag">Content Library</span><h3>Built-in content that takes the blank page off your desk</h3><p>One of the biggest barriers to employee training isn't willpower – it's the sheer amount of work it takes to build and maintain a content library. BizLibrary has a continuously updated library of short-form video courses covering compliance, safety, leadership, communication, and professional skills – so you can launch training faster without building everything yourself.</p><a class="card-link" href="products/content-libraries.html">Explore the content library →</a></div>
+      <div class="card"><span class="tag">LMS Platform</span><h3>Assign, track, and report without rebuilding your process every week</h3><p>Our staff training software is designed for people who didn't join the field to be Head Software Operator. Set up learning paths, assign courses to individuals or whole departments, and track who's completed what – all from a dashboard that doesn't require a manual to understand.</p><a class="card-link" href="products/bizlms.html">See the platform features →</a></div>
+      <div class="card"><span class="tag">Learning Paths</span><h3>Give employees a clear path forward – and a reason to stay.</h3><p>Turnover is expensive. And one of the most consistent reasons employees leave? They don't see a future at their company. BizLibrary lets you build structured learning paths tied to roles, career tracks, and skill development – so employees know exactly what growth looks like at your organization.</p></div>
+      <div class="card"><span class="tag">Custom Content</span><h3>Your training. Your policies. All in one place.</h3><p>Off-the-shelf content covers a lot of ground, but some training has to come from you – your SOPs, your culture, your way of doing things. BizLibrary lets you build and upload your own videos, documents, and SCORM content right alongside our library courses.</p></div>
+      <div class="card"><span class="tag">BizReady AI Practice</span><h3>Practice that builds real-world skills - directly in your workforce training software</h3><p>BizReady's AI Roleplay helps employees build real skills through guided, realistic practice sessions. Learners can rehearse difficult conversations, strengthen coaching and leadership skills, and apply policies in scenarios that feel relevant to their day-to-day work. It’s a safe space to practice, problem-solve, and think critically before the stakes are real. The result: more confident employees, better conversations, and skills that actually stick.</p><a class="card-link" href="products/bizready.html">Explore BizReady →</a></div>
+      <div class="card"><span class="tag">Why invest</span><h3>Why Invest in Employee Training Software?</h3><p>Training is easier to defend when you can connect it to outcomes your business already cares about. Employee training software can help small teams:</p><ul class="check-list"><li>Reduce manual admin work</li><li>Improve compliance visibility</li><li>Support onboarding consistency</li><li>Build leadership and workplace skills</li><li>Increase employee engagement</li><li>Strengthen retention and internal mobility</li></ul><p style="margin-top:12px">In other words: fewer loose ends, better records, and a training program that doesn't live entirely in your inbox.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="eyebrow">Success stories</div>
+      <h2>Real teams. Real results. Real numbers.</h2>
+      <p>These aren't cherry-picked edge cases. They're organizations that look a lot like yours – with limited bandwidth, high stakes, and a need for training that actually delivers.</p>
+    </div>
+    <div class="card-grid" style="margin-top:36px">
+      <div class="card"><span class="tag">Manufacturing • 200+ employees</span><h3>Intek Plastics</h3><p><b>$800K+</b> saved annually across overtime &amp; audit fines</p><p>By moving training into employees' shifts and keeping safety compliance current year-round, Intek Plastics eliminated overtime training costs and audit penalties – while achieving a 100% safety scorecard year after year.</p><a class="card-link" href="customers/index.html">Read the full story →</a></div>
+      <div class="card"><span class="tag">Food Service • Multi-location</span><h3>Condado Tacos</h3><p><b>70%</b> internal promotion rate from hourly to salaried roles</p><p>In an industry where turnover is the norm, Condado Tacos made it the exception. Their Managers in Training program – powered by BizLibrary soft skills content – helped frontline employees grow into leadership roles from within.</p><a class="card-link" href="customers/index.html">Read the full story →</a></div>
+      <div class="card"><span class="tag">Food &amp; Beverage • 200 employees</span><h3>Milo's Tea Company</h3><p><b>96%</b> of leaders said the program advanced their career</p><p>Milo's Tea Company launched a blended leadership program using BizLibrary content and virtual coaching circles. The result: 120 leaders engaged, 97% positive experience ratings, and a pipeline of confident managers ready to grow the business.</p><a class="card-link" href="customers/index.html">Read the full story →</a></div>
     </div>
   </div>
 </section>
@@ -486,20 +517,14 @@ def build_core_pages():
   <div class="wrap">
     <div class="split">
       <div>
-        <div class="eyebrow">Open Architecture</div>
-        <h2>Works as your LMS—or powers the LMS you already love.</h2>
-        <p>Already invested in Workday, Cornerstone, SuccessFactors, or an internal portal? Our Content API v1.1 and SCIM API v1.2 integrate cleanly alongside your enterprise stack.</p>
-        <a class="link" href="developers/index.html">Inspect live API specs →</a>
+        <div class="eyebrow">Cut the data duplication</div>
+        <h2>Integrations that close the loop</h2>
+        <p>When BizLibrary integrates with your HRIS, employee information flows where it needs to go. Learner records can stay current, assignments can reflect role or team changes, reporting is easier to trust – and you only enter information once.</p>
+        <a class="link" href="developers/index.html">Explore the Developers portal →</a>
       </div>
       <div class="card">
-        <span class="tag">Verified Standards</span>
-        <h3>Enterprise-ready from day one</h3>
-        <ul class="check-list">
-          <li>SCORM 1.2, AICC, and xAPI content delivery</li>
-          <li>Content API v1.1 with JSON:API catalog search &amp; launch</li>
-          <li>SCIM 2.0 (RFC 7644) for Users, Groups, and Training History</li>
-          <li>API Key (x-api-key) and OAuth 2.0 authentication</li>
-          <li>G2 Leader, Enterprise · Fall 2026</li>
+        <ul class="pill-list">
+          <li>BambooHR</li><li>Rippling</li><li>ADP</li><li>UKG</li><li>Paylocity</li><li>Microsoft Teams</li><li>Slack</li><li>Salesforce</li><li>SSO / SAML</li><li>SCORM / AICC</li><li>Zoom</li><li>+ Many more</li>
         </ul>
       </div>
     </div>
@@ -509,16 +534,16 @@ def build_core_pages():
 <section class="section trust-band">
   <div class="wrap trust-split">
     <div>
-      <div class="eyebrow">Proof you can check</div>
-      <h2>Recognized on G2 by learning leaders.</h2>
-      <p>Independent reviews from HR and L&amp;D teams back up the substance: curated content, practical AI practice, and a partner that stays with you after launch.</p>
-      <a class="link" href="customers/index.html">Read customer outcomes →</a>
+      <div class="eyebrow">Recognized on G2</div>
+      <h2>Our Reputation in the Training Industry</h2>
+      <p>Major industry players like Brandon Hall, Training Industry, G2, and more recognize excellence in our products and services through new awards every year.</p>
+      <a class="link" href="customers/index.html">Explore Client Success Stories →</a>
     </div>
     {g2_badges("")}
   </div>
 </section>
 
-{closing_cta("")}
+{closing_cta("", heading="Your employees deserve training that doesn't feel like homework.", sub="And you deserve a platform that actually makes your job easier. Let's figure out if BizLibrary is the right fit for your team.")}
 '''
     pages["why-bizlibrary.html"] = render_page(
         title="Why BizLibrary — Curated Learning, BizReady & Dedicated Partnership",
@@ -532,9 +557,8 @@ def build_core_pages():
     contact_body = f'''
 <section class="hero compact">
   <div class="wrap">
-    <div class="eyebrow">Contact BizLibrary</div>
-    <h1>Reach the right team on the first try.</h1>
-    <p class="sub">Whether you are evaluating BizLibrary, need help with an active account, or want API credentials for your engineering team, we route you straight to a specialist.</p>
+    <div class="eyebrow">BizLibrary</div>
+    <h1>Contact Us</h1>
   </div>
 </section>
 
@@ -542,30 +566,25 @@ def build_core_pages():
   <div class="wrap">
     <div class="card-grid" style="margin-bottom:56px">
       <div class="card">
-        <span class="tag">New Customers</span>
-        <h3>Sales &amp; Demos</h3>
-        <p>Explore licensing, BizReady pilots, and tailored platform demos for your organization.</p>
-        <a class="card-link" href="demo.html">Schedule a 20-minute demo →</a>
+        <h3>I want to speak with a learning expert about how BizLibrary can help my organization</h3>
+        <a class="card-link" href="demo.html">Book a Demo →</a>
       </div>
       <div class="card" id="support">
-        <span class="tag">Existing Clients</span>
-        <h3>Client Support &amp; Sign In</h3>
-        <p>Need help with your BizLMS portal, learner access, or Client Experience Manager? Use the routing form below or sign in to your organization's portal.</p>
-        <a class="card-link" href="#contact-form">Message Client Support →</a>
+        <h3>I’m a current client and need help from Technical Support</h3>
+        <a class="card-link" href="https://support.bizlibrary.com/hc/en-us" target="_blank" rel="noopener">Contact Support →</a>
       </div>
       <div class="card">
-        <span class="tag">Engineering &amp; Partners</span>
-        <h3>API &amp; Integration Inquiries</h3>
-        <p>Request your Billing ID and API Key for Content API v1.1 or SCIM API v1.2, or join the BizReady API early-access list.</p>
-        <a class="card-link" href="developers/index.html">Visit Developers Portal →</a>
+        <h3>I have a question about webinars or recertification credits</h3>
+        <a class="card-link" href="mailto:events@bizlibrary.com">Contact Marketing →</a>
+        <p style="margin-top:8px;font-size:14px;color:var(--muted)">Contact Marketing at events@bizlibrary.com</p>
       </div>
     </div>
 
     <div class="demo-split" id="contact-form">
       <div>
         <div class="eyebrow">Direct Message</div>
-        <h2 style="font-size:38px;margin-top:12px">Send a note to our team.</h2>
-        <p style="font-size:16.5px;margin-top:14px;color:var(--ink)">Pick the right routing queue and we will reply within one business day.</p>
+        <h2 style="font-size:38px;margin-top:12px">Contact Us</h2>
+        <p style="font-size:16.5px;margin-top:14px;color:var(--ink)">Looking to partner with BizLibrary or need client support? Connect with our Partnership Team or Client Services today!</p>
         <ul class="check-list" style="margin-top:24px">
           <li>Headquarters: St. Louis, Missouri (serving clients nationwide &amp; globally)</li>
           <li>Dedicated Client Experience Manager assigned to every client</li>

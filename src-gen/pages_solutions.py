@@ -74,422 +74,415 @@ def build_solution_pages():
     use_cases = [
         (
             "solutions/compliance.html",
-            "Compliance & Risk Reduction — BizLibrary",
-            "Automate compliance training, state-specific renewals, and 30-second audit reporting with BizLibrary.",
+            "Compliance Training Software for HR Teams | BizLibrary",
+            "An all-in-one compliance training solution with audit-ready reporting, automated assignments, and state-specific courses, built for HR teams who own training alongside everything else.",
             dict(
-                eyebrow="Use Case · Compliance & Risk Reduction",
-                h1="Audit-ready compliance without chasing spreadsheets.",
-                sub="Automate annual assignments, track every completion by site and jurisdiction, and pair required lessons with BizReady policy escalation practice.",
-                secondary_label="Explore Content Libraries",
+                eyebrow="Compliance Training Platform",
+                h1="Compliance Training Software Without the Chaos",
+                sub="An all-in-one compliance training solution with audit-ready reporting, automated assignments, and state-specific courses, built for HR teams who own training alongside everything else.",
+                secondary_label="Browse Compliant Courses",
                 secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Automated renewals", "Set annual or semi-annual recurrence rules once—BizLMS handles reminders, escalations, and completion certificates."),
-                    ("Current regulatory content", "Cover workplace harassment, OSHA, HIPAA, cybersecurity, and ethics with micro-lessons refreshed regularly."),
-                    ("30-second audit proof", "Export timestamped completion logs by department, state, or role the moment an auditor requests them."),
+                    ("Tracking compliance in spreadsheets", "When auditors ask for proof, you shouldn't need a full day to find it. Manual tracking creates risk and eats your time."),
+                    ("Chasing employees to complete training", "Sending reminder emails, following up with managers, and still getting low completion rates — it's exhausting."),
+                    ("Juggling multiple vendors and systems", "One vendor for safety, another for harassment, a spreadsheet for tracking — fragmented tools mean fragmented compliance."),
                 ],
-                metrics=[("30 sec", "Audit report pull"), ("96%", "Avg required completion"), ("13,000<em>+</em>", "Curated courses")],
-                quote="We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
+                metrics=[("$800K", "Risk Mitigated · Manufacturing client"), ("30s", "Audit Report Pull · vs. a full day manually"), ("100%", "Completion Rates · With automated reminders")],
+                quote="We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds last month—something that used to take me a full day. And our team actually completes their training now.",
                 cite="Michelle M. · Director of Training &amp; Development",
-                checklist_eyebrow="From Checkbox to Readiness",
-                checklist_h2="Go beyond completion rates.",
-                checklist_p="Pair required compliance courses with BizReady HR Policy Escalation roleplays so supervisors know exactly what to say and document when an issue arises.",
-                checklist_title="Compliance toolkit",
+                checklist_eyebrow="Expert-Built Content",
+                checklist_h2="Workplace Compliance Training Courses. One Platform.",
+                checklist_p="Our expert-developed compliance training courses are updated as regulations change. They cover anti-harassment, cybersecurity, workplace safety, HR law, and the industry mandates your auditors ask about.",
+                checklist_title="Anti-Harassment · State-compliant harassment prevention training with content meeting requirements in all 50 states.",
                 checklist_items=[
-                    "State-specific workplace harassment and ethics tracks",
-                    "Automated overdue manager digests &amp; escalation alerts",
-                    "SCIM 2.0 user sync so new hires enroll on day one",
-                    "BizReady HR Policy Escalation practice scenarios",
+                    "Sexual harassment",
+                    "Workplace bullying",
+                    "Bystander intervention",
+                    "Manager obligations",
+                    "Cybersecurity &amp; Data Privacy: phishing awareness, data protection, safe internet usage",
+                    "Workplace Safety &amp; OSHA: OSHA compliance, hazard recognition, emergency planning",
                 ],
-                cta_h2="Automate your compliance calendar this quarter.",
+                cta_h2="Running HR Compliance Training for Employees Made Simple.",
+                cta_sub="Small HR teams are being asked to do big things. Stay compliant. Reduce risk. Support your people—all without adding headcount.",
             ),
         ),
         (
             "solutions/onboarding.html",
-            "Faster Employee Onboarding — BizLibrary",
-            "Ramp new hires faster with structured 30-60-90 day learning paths, micro-learning, and BizReady practice.",
+            "Build Your Onboarding Experience with BizLibrary",
+            "Create a Wow-Worthy Onboarding Experience with BizLibrary.",
             dict(
-                eyebrow="Use Case · Employee Onboarding",
-                h1="Turn day one into measurable readiness.",
-                sub="Automatically assign role-specific 30-60-90 day onboarding tracks the moment a new hire lands in your HRIS—so managers spend time coaching, not chasing basics.",
-                secondary_label="See BizLMS Automation",
-                secondary_href="../products/bizlms.html",
+                eyebrow="Employee Onboarding",
+                h1="Create a Wow-Worthy Onboarding Experience",
+                sub="The first few weeks at a new job can set the tone for an employee’s entire tenure. Our comprehensive approach to this crucial time will help you give new hires a customized onboarding experience they'll brag to their friends about.",
+                secondary_label="Explore Our Content Library",
+                secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Day-one SCIM provisioning", "New hires appear automatically via SCIM 2.0 with their compliance, culture, and role tracks ready to launch."),
-                    ("Role-mapped ramp paths", "Use BizSkills blueprints across 500+ roles so every hire learns the exact skills their job requires."),
-                    ("Safe practice before go-live", "Let new managers and customer-facing hires rehearse real scenarios in BizReady before solo calls."),
+                    ("Before They’re Hired", "Positioning your company as the best choice. Highlighting your benefits."),
+                    ("Before They Start", "Welcoming them to the team. Beginning their learning journey. Announcing their arrival."),
+                    ("Their First Day", "Introductory methods for remote, on-site, and hybrid teams. Elected benefits walk-through."),
                 ],
-                metrics=[("60%", "Faster to competency"), ("500<em>+</em>", "Job roles mapped"), ("75%", "Retention with practice")],
-                quote="Structured onboarding tracks let every new hire see their 30-60-90 day expectations clearly from their first morning.",
-                cite="BizLibrary Client · People Operations",
-                checklist_eyebrow="Consistent Across Every Site",
-                checklist_h2="One onboarding standard across every location.",
-                checklist_p="Whether you hire across one headquarters or twenty regional branches, every employee gets the same high-trust welcome and verifiable completion milestones.",
-                checklist_title="Onboarding capabilities",
+                metrics=[("First Week", "Learning the company lingo · Managing their managers: defining the 1:1"), ("First Month", "Meeting their team · Job-specific training · Software &amp; technical training"), ("Six Months &amp; Beyond", "Check-in with the new hire &amp; their manager · Celebrating milestones")],
+                quote="One of the things that really got us with the BizLibrary partnership is there was such an amazing implementation team and ongoing level of support that we had never experienced before with any other vendor that we had worked with.",
+                cite="Michelle Matsche · Challenge Unlimited",
+                checklist_eyebrow="Onboarding",
+                checklist_h2="Retain Employees with a Personalized Onboarding Experience",
+                checklist_p="We'll help you welcome your new hires in a way they'll remember.",
+                checklist_title="Custom-made Experiences",
                 checklist_items=[
-                    "Automated 30-60-90 day role-based tracks",
-                    "Custom company welcome videos &amp; handbook sign-off",
-                    "Manager progress dashboards with overdue alerts",
-                    "BizReady practice for customer &amp; team conversations",
+                    "Create a personalized experience within your onboarding program by tailoring our content library for your brand mission, vision, and values. Or – upload your own custom content to BizLMS for easy on-demand delivery.",
+                    "Centralized Training: Use BizLMS’s hybrid classroom feature to streamline and centralize training delivery, tracking, and reporting for your onboarding program, wherever your new hires are located.",
+                    "Built-in Progress: Create curated content paths with learning initiatives and track progress as your new employees complete onboarding, whether it’s their first day or six months into their new role.",
+                    "Results Right Away: Our seasoned Implementation and Client Success Teams will help you build a custom onboarding program from our best practice blueprints (including pre-written templates and activities), so you can successfully launch in less than 90 days.",
                 ],
-                cta_h2="Build a repeatable onboarding engine.",
+                cta_h2="Get Started with BizLibrary",
+                cta_sub="Don't wait to retain new employees and create lasting connections!",
             ),
         ),
         (
             "solutions/leadership.html",
-            "Leadership Development — BizLibrary",
-            "Build confident first-time managers and senior leaders with micro-learning and BizReady AI roleplay coaching.",
+            "Develop Leaders at Every Level with BizLibrary",
+            "Programs designed to develop & retain top talent with content created and delivered by experts.",
             dict(
-                eyebrow="Use Case · Leadership Development",
-                h1="Turn promoted individual contributors into confident coaches.",
-                sub="Most managers learn leadership the hard way—during a tough review. Pair 5-minute leadership micro-lessons with BizReady AI roleplay so they practice before it counts.",
-                secondary_label="Try Performance Coaching Roleplay",
-                secondary_href="../products/bizready.html#roleplay-studio",
+                eyebrow="Leadership Development",
+                h1="Develop Leaders at Every Level",
+                sub="Programs designed to develop &amp; retain top talent with content created and delivered by experts",
+                secondary_label="Explore Our Content",
+                secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Micro-lessons that stick", "Short 5-minute videos on delegation, feedback, and accountability fit cleanly into a busy manager's week."),
-                    ("Rehearse tough conversations", "Managers practice giving difficult feedback and navigating conflict with adaptive BizReady AI personas."),
-                    ("Objective readiness scores", "HR and VPs see readiness scores across every leadership cohort instead of relying on attendance sheets."),
+                    ("Leading Self", "Retain and engage high potentials while providing them a career path to management"),
+                    ("Leading Others", "Help team members move from individual contributor to management by building their confidence to lead others"),
+                    ("Leading Leaders", "Upskill your seasoned leaders in the most essential and in-demand skills for a modern workforce"),
                 ],
-                metrics=[("75%", "Retention with practice"), ("6x", "More learning gains"), ("1,500<em>+</em>", "Mapped skills")],
-                quote="It feels like practicing with a real person, incredibly realistic and engaging.",
-                cite="BizReady learner · Leadership Cohort",
-                checklist_eyebrow="Built for Every Leadership Tier",
-                checklist_h2="From emerging leads to directors.",
-                checklist_p="Deploy structured cohorts for first-time supervisors, middle managers, and senior leaders—all guided by your Dedicated Client Experience Manager.",
-                checklist_title="Leadership curriculum",
+                metrics=[("Leading Self", "High potentials"), ("Leading Others", "Individual contributor to management"), ("Leading Leaders", "Seasoned leaders")],
+                quote="Our leaders are now being provided with the development they need to do their jobs",
+                cite="Edie I. · Manager of Training &amp; Organizational Development · Mid-Market (51 - 1000 employees)",
+                checklist_eyebrow="Leadership Development",
+                checklist_h2="Set a New Leadership Baseline",
+                checklist_p="Build a deep bench of leaders with programs designed around core leadership skillsets and content delivered by experts",
+                checklist_title="Core leadership skillsets",
                 checklist_items=[
-                    "Coaching for Performance &amp; Difficult Conversations",
-                    "Delegation, Accountability &amp; Change Management",
-                    "BizReady AI roleplay scored on your leadership values",
-                    "Cohort analytics and manager skill-gap tracking",
+                    "Engagement &amp; Motivation",
+                    "Coaching &amp; Counseling",
+                    "New Manager Effectiveness",
+                    "Leading Innovation &amp; Creativity",
+                    "Team Building",
+                    "Remote &amp; Hybrid Leadership",
+                    "Communication for Leaders",
+                    "Performance Coaching &amp; Conflict Resolution",
+                    "Leading Change",
                 ],
-                cta_h2="Launch a leadership cohort your managers value.",
+                cta_h2="Get Started with BizLibrary",
+                cta_sub="Cohort-Based, Expert-Led Learning Academies. BizAcademy gives leaders and managers the expertise they need to inspire teams, excel as a leader, and drive a culture of growth.",
             ),
         ),
         (
             "solutions/sales-enablement.html",
-            "Sales Enablement & Coaching — BizLibrary",
-            "Ramp sales reps faster and sharpen objection handling with micro-learning and BizReady AI roleplay.",
+            "Sales & Customer Service Training Programs with BizLibrary",
+            "Retain Your Reps & Create an A+ Customer Experience.",
             dict(
-                eyebrow="Use Case · Sales Enablement",
-                h1="Sharpen every discovery call before reps get on the phone.",
-                sub="Upload your talk tracks and objection playbooks into BizReady so reps rehearse pricing pushback and executive discovery—with instant, objective coaching.",
-                secondary_label="Try Sales Objection Roleplay",
-                secondary_href="../products/bizready.html#roleplay-studio",
+                eyebrow="Sales &amp; Customer Service",
+                h1="Retain Your Reps &amp; Create an A+ Customer Experience",
+                sub="Sales and customer service representatives experience some of the highest turnover rates in any job category. Coaching employees to perform under pressure and giving them opportunities to develop their careers can be a hard thing to pull off – but with BizLibrary, it’s never been easier.",
+                secondary_label="Meet BizSkills",
+                secondary_href="../products/bizskills.html",
                 pillars=[
-                    ("Playbook-grounded practice", "Attach your actual value messaging and competitive talk tracks so every roleplay reflects how you sell."),
-                    ("Faster new-rep ramp", "New AEs and BDRs run unlimited practice calls on day one instead of burning live pipeline."),
-                    ("Evidence-based coaching", "Sales managers review readiness scores and rubric breakdowns to focus 1:1s where they move revenue."),
+                    ("Soft Skills for Sales", "Active listening, handling rejection, prospect research, relationship-building, negotiation, and more!"),
+                    ("Hard Skills for Sales", "Building product/service value propositions, how to qualify prospects, sales funnel knowledge, outlining the sales process to prospects, giving a demo, and more!"),
+                    ("Creating the Customer Spark", "Patience within difficult conversations, communicating efficiently, attention to detail, maintaining positivity, demonstrating empathy, and more!"),
                 ],
-                metrics=[("60%", "Faster to competency"), ("75%", "Retention with practice"), ("6x", "More learning gains")],
-                quote="Giving reps a safe place to practice tough pricing objections before live buyer calls raised confidence across the entire floor.",
-                cite="BizLibrary Pilot Feedback · Revenue Enablement",
-                checklist_eyebrow="Always-On Practice",
-                checklist_h2="Reinforce every product launch and quarterly play.",
-                checklist_p="Roll out a new messaging playbook on Monday and verify rep readiness across every region by Friday.",
-                checklist_title="Sales enablement toolkit",
+                metrics=[("Keeping the Customer", "Software knowledge · De-escalation and escalation strategy techniques · Opening &amp; closing a support case"), ("Coaching Reps", "Supporting &amp; motivating employees · Providing constructive feedback · Troubleshooting &amp; problem-solving"), ("1500", "Off-the-shelf skills linked to your roles by BizSkills")],
+                quote="As a sales organization, we have an intense focus on sales. All things sales. It's very important... BizLibrary's job is to get the best training experience for everyone that [they] work with.",
+                cite="Marshall Fields · ViaMedia",
+                checklist_eyebrow="Sales &amp; Customer Service",
+                checklist_h2="Develop Your Employees’ Potential into High Performance",
+                checklist_p="Build a sales and customer service culture that rocks.",
+                checklist_title="Expert-led Content by Sales &amp; Customer Service Legends",
                 checklist_items=[
-                    "Enterprise discovery, negotiation &amp; objection micro-courses",
-                    "Custom BizReady buyer personas grounded in your playbook",
-                    "Objective scoring on discovery, empathy &amp; value framing",
-                    "Trackable readiness by rep, team, and region",
+                    "Whether you’re training an entire call center of newbies or refreshing best practices for your seasoned front-line staff, BizLibrary’s expert-led content from names like Simon T. Bailey, Shep Hyken, and Jim Cathcart will help you create customer service excellence at scale.",
+                    "Customized Learning Plans Specific to Your Employees: Provide turn-key role-specific training plans to your learners that can be customized to their current position and their development goals.",
+                    "Dispersed Workforce? No Problem: Leverage our on-demand content and BizLMS’s hybrid classroom functionality to train your remote and hybrid employees.",
+                    "Quick Implementation to See Results Right Away: launch in less than 90 days.",
                 ],
-                cta_h2="Pilot BizReady with one sales team this month.",
+                cta_h2="Get Started with BizLibrary",
+                cta_sub="Get the step-by-step playbook on building a training program that develops confident representatives.",
             ),
         ),
         (
             "solutions/upskilling.html",
-            "Workforce Upskilling & Reskilling — BizLibrary",
-            "Close skill gaps and retain top talent with BizSkills role mapping and 13,000+ curated micro-courses.",
+            "Employee Development | BizLibrary",
+            "One platform for all of your training needs.",
             dict(
-                eyebrow="Use Case · Workforce Upskilling",
-                h1="Close skill gaps from within your existing team.",
-                sub="Map 1,500+ workplace skills across 500+ job roles with BizSkills, then deliver targeted micro-learning paths that build internal mobility and retention.",
-                secondary_label="Explore BizSkills",
-                secondary_href="../products/bizskills.html",
+                eyebrow="Employee Development Platform",
+                h1="One platform for all of your training needs",
+                sub="Centralize your LMS, content library, and reporting in one place — so HR can automate tracking, streamline assignments, and prove impact without juggling tools.",
+                secondary_label="Explore BizLMS",
+                secondary_href="../products/bizlms.html",
                 pillars=[
-                    ("Role-based skill blueprints", "Start with 500+ pre-mapped roles and tailor priorities to your organization's competency model."),
-                    ("Targeted micro-learning", "Learners get focused 5-minute lessons matched to their exact skill gaps—no catalog overwhelm."),
-                    ("Visible career pathways", "Give employees clear tracks from individual contributor to lead or cross-functional specialist."),
+                    ("Training scattered across locations and teams", "Different sites, departments, and managers all run training their own way — so consistency, quality, and the employee experience suffer."),
+                    ("A patchwork of disconnected systems", "LMS in one place, content in another, spreadsheets tracking the rest. Nothing talks to each other, and nothing tells the full story."),
+                    ("Manual assignments, follow-ups, and reminders", "HR spends the day chasing completions and stitching reports together instead of focusing on the work that actually moves the business."),
                 ],
-                metrics=[("1,500<em>+</em>", "Workplace skills"), ("500<em>+</em>", "Roles mapped"), ("13,000<em>+</em>", "Curated courses")],
-                quote="Giving employees clear skill pathways transformed training from a compliance chore into a retention driver.",
-                cite="BizLibrary Enterprise Client · Talent Development",
-                checklist_eyebrow="Internal Mobility",
-                checklist_h2="Measure skill growth quarter over quarter.",
-                checklist_p="Combine BizSkills assessments, BizAI path recommendations, and BizReady practice to see which teams are ready for what's next.",
-                checklist_title="Upskilling architecture",
+                metrics=[("50%", "Less Time Spent Managing Onboarding"), ("40%", "Promoted From Within"), ("2x", "Faster Time to Productivity")],
+                quote="I wear a lot of hats and don't have time to build training from scratch. BizLibrary gives me ready-to-go content that's actually good, and a system simple enough that I'm not spending hours figuring it out.",
+                cite="Dustin H. · Learning &amp; Development Manager",
+                checklist_eyebrow="One Platform",
+                checklist_h2="One system to run onboarding, development and leadership training",
+                checklist_p="BizLibrary helps growing teams replace disconnected tools with one easier way to assign, track, manage, and improve learning. Built for lean HR teams that need visibility, consistency, and results without adding complexity.",
+                checklist_title="Built for lean HR teams",
                 checklist_items=[
-                    "1,500+ skills mapped across technical, power &amp; leadership domains",
-                    "BizAI smart learning path assembly",
-                    "Self-directed career tracks alongside assigned training",
-                    "Exportable progress via SCIM 2.0 Training History",
+                    "Centralized onboarding and training management: Assign, track, and manage training in one place across roles, teams, and locations.",
+                    "Role-based learning paths: Build structured development journeys based on job role, career stage, or team need.",
+                    "Leadership development built in: Support first-time and emerging managers with training that improves confidence and effectiveness.",
+                    "Reporting that shows business impact: Track progress, completion, engagement, and development activity without manual work.",
                 ],
-                cta_h2="Map your workforce skills in 20 minutes.",
+                cta_h2="Too many tools. Too much chaos.",
+                cta_sub="Managing training across multiple locations, teams, and systems gets messy fast. You need one platform that brings it all together — and scales with you as your company and needs grow.",
             ),
         ),
     ]
 
     for path, title, desc, cfg in use_cases:
+        cta_sub = cfg.pop("cta_sub", None)
+        body = _solution_template(**cfg)
+        if cta_sub:
+            body = body.replace(closing_cta("../", heading=cfg["cta_h2"]), closing_cta("../", heading=cfg["cta_h2"], sub=cta_sub))
         pages[path] = render_page(
             title=title,
             description=desc,
             prefix="../",
             active="solutions",
-            body_html=_solution_template(**cfg),
+            body_html=body,
         )
 
     industries = [
         (
             "industries/manufacturing.html",
-            "Manufacturing Training & Safety LMS — BizLibrary",
-            "Shift-friendly OSHA safety, compliance, and frontline supervisor readiness built for manufacturing teams.",
+            "Manufacturing Industry Page | BizLibrary",
+            "Train for Safety. Develop for Performance.",
             dict(
-                eyebrow="Industry · Manufacturing",
-                h1="Safer plants, sharper supervisors, zero shift disruption.",
-                sub="Deliver 5-minute OSHA safety, equipment, and frontline leadership lessons designed for multi-shift plants—with automated audit logs for every facility.",
-                secondary_label="Browse Safety Courses",
+                eyebrow="Manufacturing Training Platform",
+                h1="Train for Safety. Develop for Performance.",
+                sub="Standardize safety training, develop frontline skills, and get employees job-ready faster – all in one system built for lean HR teams supporting manufacturing.",
+                secondary_label="View Our Content",
                 secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Shift-friendly micro-learning", "Concise 3–7 minute lessons fit into shift huddles and kiosk stations without pulling lines offline."),
-                    ("OSHA &amp; hazard compliance", "Cover Lockout/Tagout, HazCom, PPE, and forklift safety with automatic annual recertification."),
-                    ("Frontline supervisor coaching", "Equip newly promoted plant leads to coach teams and handle floor escalations with BizReady."),
+                    ("Workplace Safety &amp; Compliance", "Stay audit-ready with OSHA-aligned training that covers OSHA 10/30, hazard communication, fire suppression, PPE, process safety management, and more – all built by 200+ subject matter experts and aligned with OSHA, EPA, DOT, and NEC standards."),
+                    ("Industrial Skills &amp; Onboarding", "Close skill gaps fast with scenario-based courses in 5S methodology, electrical safety, hydraulics, pneumatics, PLC's, and equipment reliability – available in 40+ languages for your entire workforce."),
+                    ("Leadership &amp; Retention", "When experienced workers retire, who's ready to lead? Build the next generation with structured career pathing, first-time manager and supervisor development, and continuous improvement training – all on-demand and built around production schedules."),
                 ],
-                metrics=[("30 sec", "Multi-site audit pull"), ("13,000<em>+</em>", "Curated courses"), ("5 min", "Avg micro-lesson")],
-                quote="We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
-                cite="Michelle M. · Director of Training &amp; Development",
-                checklist_eyebrow="Multi-Plant Governance",
-                checklist_h2="One system across every facility and shift.",
-                checklist_p="Track plant-by-plant completion rates, sync hourly and salaried rosters via SCIM 2.0, and support multilingual workforces seamlessly.",
-                checklist_title="Manufacturing essentials",
+                metrics=[("Reduce incidents", "and improve safety outcomes"), ("Build skills", "communication, leadership, and problem-solving"), ("New hires", "Get new hires productive faster")],
+                quote="Trusted by manufacturing teams who need to do more with less",
+                cite="Built for the Floor · Training That Looks Like Your Floor, Not a Corporate Office",
+                checklist_eyebrow="Why Manufacturing Teams Choose BizLibrary",
+                checklist_h2="Purpose-built for manufacturing",
+                checklist_p="With built-in flexibility for classroom, mobile, and on-the-floor delivery, BizLibrary was built for the way manufacturers actually train.",
+                checklist_title="1,000+ Manufacturing Courses",
                 checklist_items=[
-                    "OSHA general industry &amp; workplace safety micro-videos",
-                    "Multilingual captions and mobile/kiosk accessibility",
-                    "Plant-level manager dashboards and automated reminders",
-                    "Frontline supervisor coaching tracks + BizReady practice",
+                    "Compliance Made Simple: Automated tracking across all sites.",
+                    "Skills on the Floor: Training that meets workers where they are.",
+                    "Mobile-First Delivery: QR-code enabled content meets learners on the floor, in the breakroom, and in team huddles.",
+                    "Group &amp; Classroom Support: Facilitator mode supports shift-based group learning with built-in tracking and completion records.",
+                    "OSHA &amp; HR Compliance: OSHA 10/30 certification, documented completion records, and automated compliance tracking across all sites.",
+                    "Multi-Site Consistency: Whether you have 3 plants or 30, train every shift, every site, the same way – every time.",
                 ],
-                cta_h2="See BizLibrary built for multi-site manufacturing.",
+                cta_h2="Get a personalized demo built around your training needs!",
+                cta_sub="Courses filmed in real manufacturing environments – so your team sees situations they actually face on the job.",
             ),
         ),
         (
             "industries/healthcare.html",
-            "Healthcare Training & Compliance LMS — BizLibrary",
-            "HIPAA compliance, patient experience, and clinical/non-clinical leadership training for healthcare organizations.",
+            "Online Training Solutions for Your Healthcare Organization",
+            "BizLibrary for Healthcare Organizations.",
             dict(
-                eyebrow="Industry · Healthcare",
-                h1="Keep care teams compliant, supported, and ready.",
-                sub="Simplify HIPAA, workplace safety, and non-clinical leadership training across clinics and hospitals—with crisp mobile access for busy care staff.",
-                secondary_label="Explore Compliance Solutions",
-                secondary_href="../solutions/compliance.html",
+                eyebrow="BizLibrary for Healthcare Organizations",
+                h1="Engaging and Comprehensive Online Training to Overcome Tough Business Challenges",
+                sub="Even the best-run healthcare organizations face serious challenges that slow business growth and put a strain on daily operations. From productivity and employee turnover to developing current and future leaders, BizLibrary’s modern learning solutions can help you handle your everyday training needs and tackle your toughest business challenges.",
+                secondary_label="Browse Library",
+                secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Zero-friction compliance", "Automate HIPAA privacy, bloodborne pathogens, harassment prevention, and annual policy attestations."),
-                    ("Patient &amp; family empathy", "Practice de-escalation and compassionate communication in BizReady before high-stress moments."),
-                    ("Nurse &amp; clinic manager support", "Build resilient charge nurses and clinic supervisors with concise 5-minute leadership coaching."),
+                    ("Improve Productivity", "Healthcare and hospital workers face a variety of factors throughout their day that lower productivity, from miscommunications between employees to lack of proficiency with new software. Microlearning videos can deliver quick and effective training to remedy issues like these."),
+                    ("Retain Talent", "Turnover often results from employees being enticed away by competing healthcare companies. Providing high-quality, always-on development opportunities is a major factor in improving employee engagement and preventing people from taking their talent to a company that invests more in their growth."),
+                    ("Develop Leadership", "Your employees may have the education to handle everyday challenges of working in healthcare, but they often lack the leadership skills that any organization needs for ongoing success. Online leadership and management training helps current and future leaders learn skills to work through daunting issues and steer the organization."),
                 ],
-                metrics=[("96%", "Avg required completion"), ("30 sec", "Accreditation export"), ("1:1", "Dedicated CXM")],
-                quote="Having automated renewals and instant audit exports gave our training team hours back every week to focus on staff development.",
-                cite="BizLibrary Healthcare Client · L&amp;D Leadership",
-                checklist_eyebrow="Built for Distributed Clinics",
-                checklist_h2="Consistent standards across every department.",
-                checklist_p="Assign distinct tracks for clinical support, billing, front desk, and management automatically via SCIM 2.0.",
-                checklist_title="Healthcare toolkit",
+                metrics=[("HR Compliance", "Key healthcare topic area"), ("Workplace Safety", "Key healthcare topic area"), ("Leadership and Management", "Key healthcare topic area")],
+                quote="Whether it’s keeping hospital administrators up-to-date on HIPAA and HR compliance, helping doctors improve empathy and bedside manner, or training nurses how to improve communication skills, our on-demand training videos and courses fit right into the busy schedules and critical processes within your healthcare organization.",
+                cite="The BizLibrary Solution",
+                checklist_eyebrow="The BizLibrary Difference",
+                checklist_h2="Key Healthcare Topic Areas",
+                checklist_p="BizLibrary’s content library covers a variety of training and development topics needed by employees working in hospitals and healthcare, including HR compliance, workplace safety, communication skills, leadership and management, and soft skills.",
+                checklist_title="Wide Range of Content",
                 checklist_items=[
-                    "HIPAA, patient privacy &amp; healthcare compliance library",
-                    "De-escalation &amp; patient experience micro-learning",
-                    "Automated renewal tracking for every clinic location",
-                    "BizReady coaching for clinic managers and leads",
+                    "Proactive healthcare organizations combine job-specific training with the soft skills that allow employees to bring more personable care to patients.",
+                    "Variety of Formats: interactive video, microlearning, in-depth video courses, elearning courses, and ebooks.",
+                    "Reinforcement: Research shows that approximately 70% of training is forgotten within 24 hours of the training event, so BizLibrary provides built-in learning reinforcement.",
+                    "True Partnership: all our clients are paired with a Client Success Manager who helps identify specific challenges and align training to alleviate them.",
                 ],
-                cta_h2="Streamline training across your healthcare network.",
+                cta_h2="Ready to experience a modern learning solution for your healthcare organization?",
+                cta_sub="BizLibrary’s modern training solutions are designed to help you impact these challenges through high-quality content, easy-to-use learning technology, and a strategic partnership with experienced training experts.",
             ),
         ),
         (
             "industries/financial-services.html",
-            "Financial Services Training & Compliance — BizLibrary",
-            "Regulatory rigor, cybersecurity awareness, and client advisory coaching for banks, credit unions, and financial firms.",
+            "Financial Services Industry Page | BizLibrary",
+            "All Your Financial Services Training. In One Platform.",
             dict(
-                eyebrow="Industry · Financial Services",
-                h1="Regulatory rigor paired with sharper client conversations.",
-                sub="Automate ethics, privacy, and cybersecurity compliance while giving branch managers and advisors BizReady practice for high-trust client conversations.",
-                secondary_label="Try BizReady Roleplay",
-                secondary_href="../products/bizready.html#roleplay-studio",
+                eyebrow="Financial Services Training Solution",
+                h1="All Your Financial Services Training. In One Platform.",
+                sub="Simplify compliance training, accelerate onboarding, and develop the next generation of bank, credit union, and financial services leaders — all from one LMS built for regulated industries.",
+                secondary_label="See Our Content",
+                secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Audit-ready governance", "Maintain timestamped completion records across every branch and business unit for examiner reviews."),
-                    ("Cybersecurity &amp; fraud defense", "Keep phishing, social engineering, and data protection top of mind with frequent 4-minute refreshers."),
-                    ("Advisory &amp; branch coaching", "Use BizReady to rehearse fee objections, relationship reviews, and sensitive escalations."),
+                    ("Simplify Compliance Training", "Replace fragmented compliance vendors with one platform. Assign, track, and prove completion of AML, BSA, fair lending, and cybersecurity training across every branch."),
+                    ("Onboard New Employees Faster", "Get tellers, lenders, and member service reps to confident, compliant productivity in weeks, not months — with structured role-based learning paths."),
+                    ("Develop Frontline Leaders", "Build branch managers and team leads who can coach, retain talent, and deliver consistent member experiences across every location."),
                 ],
-                metrics=[("30 sec", "Examiner audit export"), ("13,000<em>+</em>", "Curated courses"), ("75%", "Retention with practice")],
-                quote="Automated branch reporting and concise micro-lessons lifted completion while cutting administrative follow-up dramatically.",
-                cite="BizLibrary Financial Services Client · Training Director",
-                checklist_eyebrow="Enterprise Security &amp; Integration",
-                checklist_h2="Fits your IT and identity standards.",
-                checklist_p="Automate branch roster sync with SCIM API v1.2 (API Key or OAuth 2.0) and deliver courses into your existing portal if needed via Content API v1.1.",
-                checklist_title="Financial services capabilities",
+                metrics=[("Stay audit-ready", "with automated compliance tracking"), ("Train faster", "tellers, lenders, and frontline staff"), ("Build leaders", "retain talent, and automate career pathing")],
+                quote="Trusted by regulated financial services organizations across the U.S.",
+                cite="Built for the Branch · Compliance Training That Looks Like Financial Services — Not a Generic Office",
+                checklist_eyebrow="Why BizLibrary",
+                checklist_h2="A learning management system built for you",
+                checklist_p="Built for the compliance and growth needs of mid-market financial services organizations.",
+                checklist_title="Stay Audit-Ready Year-Round",
                 checklist_items=[
-                    "Ethics, anti-harassment, privacy &amp; cybersecurity tracks",
-                    "Branch-by-branch compliance visibility for regional VPs",
-                    "SCIM 2.0 provisioning + Training History API search",
-                    "BizReady client advisory and leadership coaching",
+                    "Mobile + Branch Delivery: Reach tellers, lenders, and remote staff on any device — at the branch, in the back office, or on the go between meetings.",
+                    "Examiner &amp; Audit-Ready: Automated assignments, certifications, and documented completion records give you what you need for FFIEC, NCUA, OCC, FDIC, and SOC audits.",
+                    "Built for Regulated Industries: Compliance training platform aligned to BSA/AML, OFAC, GLBA, fair lending, UDAAP, Reg E/CC/Z, SEC, FINRA, and state-level requirements.",
+                    "Multi-Branch Consistency: Whether you have 5 branches or 500, deliver the same standardized training across every location, role, and shift.",
                 ],
-                cta_h2="See how financial teams modernize training with BizLibrary.",
+                cta_h2="Get a personalized demo built around your training needs!",
+                cta_sub="Courses from BizLibrary Productions and OnCourse Learning built around the regulations, conversations, and risk scenarios your bank, credit union, or financial institution actually faces.",
             ),
         ),
         (
             "industries/retail.html",
-            "Retail & Hospitality Training — BizLibrary",
-            "Faster seasonal associate ramp, mobile micro-learning, and store manager coaching for retail and hospitality.",
+            "Retail Trade | BizLibrary",
+            "Retail Employee Training Built for the Sales Floor.",
             dict(
-                eyebrow="Industry · Retail &amp; Hospitality",
-                h1="Ramp seasonal teams fast and elevate every store manager.",
-                sub="High-turnover locations can't afford week-long classrooms. Deliver mobile-friendly 5-minute lessons and BizReady customer-service practice right on the floor.",
-                secondary_label="See Onboarding Solutions",
-                secondary_href="../solutions/onboarding.html",
+                eyebrow="Retail Trade Training Solution",
+                h1="Retail Employee Training Built for the Sales Floor.",
+                sub="Onboard frontline associates faster, reduce turnover, and develop better store managers — all from one mobile-first retail learning platform built for multi-location teams.",
+                secondary_label="Request a Demo",
+                secondary_href="../demo.html",
                 pillars=[
-                    ("Mobile-first associate ramp", "Get new associates floor-ready in days with short customer service, safety, and policy micro-videos."),
-                    ("Store manager leadership", "Give store and shift managers practical coaching tools and BizReady practice for tough team conversations."),
-                    ("Multi-store visibility", "District managers see completion and readiness across every store in one clean view."),
+                    ("Mobile Learning Built for Retail", "Reach frontline associates without corporate email — through mobile-responsive courses, QR codes at the time clock, text-message reminders, and kiosk access. Learning happens between customers, in the back room, or on personal devices."),
+                    ("Onboarding &amp; Frontline Skills", "Get cashiers, sales associates, stock teams, and customer service reps productive faster with role-based learning paths covering customer service, cash handling, loss prevention, product knowledge, and retail safety."),
+                    ("Store Manager Development", "Most retail managers are promoted from within. Build first-time manager confidence with training on coaching, delegation, performance conversations, accountability, and conflict resolution — all on demand."),
                 ],
-                metrics=[("60%", "Faster to competency"), ("5 min", "Mobile micro-lessons"), ("500<em>+</em>", "Roles mapped")],
-                quote="Short, practical lessons meant store teams actually completed training between rushes instead of letting it pile up.",
-                cite="BizLibrary Retail Client · Field Operations",
-                checklist_eyebrow="Built for High-Velocity Teams",
-                checklist_h2="Keep every store aligned during peak seasons.",
-                checklist_p="Automatically enroll seasonal hires via SCIM 2.0 and deprovision cleanly when cohorts wrap—no manual license cleanup.",
-                checklist_title="Retail &amp; hospitality essentials",
+                metrics=[("5–10 minute", "Train associates between customers — in 5–10 minute increments"), ("Reduce turnover", "with faster, more confident onboarding"), ("Every location", "Deliver consistent training across every location")],
+                quote="Trusted by retail and consumer goods organizations across the U.S.",
+                cite="Built for the Sales Floor · Retail Staff Training That Looks Like Your Store — Not a Corporate Classroom",
+                checklist_eyebrow="Why BizLibrary",
+                checklist_h2="A retail LMS for chains, franchises, and specialty retailers",
+                checklist_p="Built for the onboarding, retention, and compliance needs of multi-location retail organizations.",
+                checklist_title="Retail compliance training, customer service, and leadership — in one platform",
                 checklist_items=[
-                    "Customer service, de-escalation &amp; loss-prevention lessons",
-                    "Mobile-friendly 3–6 minute micro-videos",
-                    "Automated SCIM 2.0 seasonal hire provisioning",
-                    "District-level compliance and readiness dashboards",
+                    "Mobile + Kiosk Delivery: Reach associates without corporate email — on personal devices, store tablets, kiosks, or QR codes at the time clock. No app required.",
+                    "Multi-Location Consistency: Whether you run 10 stores or 1,000, deliver standardized learning across every location, region, and franchise — with centralized reporting.",
+                    "Multi-State Compliance: Harassment prevention, workplace violence, safety, and labor training kept current across every state you operate in — automatic content updates.",
+                    "Customization Without IDs: Upload SOPs, add company videos, modify quizzes, and create location-specific learning — no instructional designers required.",
                 ],
-                cta_h2="Ramp your next cohort faster with BizLibrary.",
+                cta_h2="Get a personalized demo built around your training needs!",
+                cta_sub="Courses built around the customers, conversations, and pressure points your associates, cashiers, and store managers actually face every shift.",
             ),
         ),
         (
             "industries/public-sector.html",
-            "Public Sector & Construction Training — BizLibrary",
-            "Accessible OSHA safety, public leadership, and verifiable compliance training for agencies and construction teams.",
+            "Workplace Safety Training | BizLibrary",
+            "Keep Your Employees Safe with BizLibrary.",
             dict(
-                eyebrow="Industry · Public Sector &amp; Construction",
-                h1="Verifiable safety and accessible compliance for every crew.",
-                sub="Equip field crews, project supervisors, and public agency staff with concise OSHA safety, ethics, and leadership training—with audit-ready records across every division.",
-                secondary_label="Explore Compliance Solutions",
-                secondary_href="../solutions/compliance.html",
+                eyebrow="Workplace Safety",
+                h1="Keep Your Employees Safe with BizLibrary",
+                sub="We know that tracking and administering vital safety training can be a slow and difficult process - but it doesn't have to be. With a combination of engaging, interactive microlearning and an LMS that provides top of the line reporting capabilities, BizLibrary can help you administer and track all your workplace safety training at the click of a button.",
+                secondary_label="Browse Our Library",
+                secondary_href="../products/content-libraries.html",
                 pillars=[
-                    ("Field &amp; jobsite safety", "Deliver OSHA safety, hazard recognition, and equipment refreshers accessible from any mobile device."),
-                    ("Accessible &amp; inclusive design", "Multilingual captions and clean, distraction-free lessons built for diverse agency and field workforces."),
-                    ("Transparent public accountability", "Pull clean completion and certification records by department or crew in seconds."),
+                    ("Engaging Microlearning Content", "Forget the long and boring training videos of the past – our interactive microlearning content helps your team stay focused and engaged for maximum retention. Our variety of formats and producer partners, including Vector Solutions, ensures that your team has multiple training options."),
+                    ("Robust Reporting Capabilities", "BizLMS’s comprehensive reporting dashboards empower administrators to reach 100% compliance on important safety training topics. Use BizLMS to assign, schedule, track, and deliver training, plus much more – all within a single platform."),
+                    ("Hybrid Training Facilitation", "Get all your learners in the same room – from anywhere in the world. Our Hybrid Classroom’s attendance tracking, video and audio capabilities, polls, and other features give administrators all the tools they need to manage both virtual and in-person training directly from BizLMS."),
                 ],
-                metrics=[("30 sec", "Compliance export"), ("13,000<em>+</em>", "Curated courses"), ("1:1", "Dedicated CXM")],
-                quote="Having every safety and ethics completion tracked automatically across departments eliminated weeks of manual audit prep.",
-                cite="BizLibrary Public Sector Client · HR &amp; Safety",
-                checklist_eyebrow="Built for Field &amp; Office Alike",
-                checklist_h2="One platform for agencies, crews, and supervisors.",
-                checklist_p="Pair required safety and ethics training with supervisor coaching so field leads handle documentation and team feedback consistently.",
-                checklist_title="Public sector &amp; construction toolkit",
+                metrics=[("Safety Processes", "Emergency planning · Crisis management · Accident reporting"), ("General Safety", "Fire protection · First aid · OSHA / OHSA Compliance"), ("Safety for Construction", "Electrocution hazards · Ladder safety · PPE in construction environments")],
+                quote="This [BizLibrary partnership] helped employees with their job performance, maintaining certifications, and retaining their knowledge. We also had employees looking at OSHA trainings or other trainings that they weren’t currently assigned to, but they were going on their own and looking to educate themselves.",
+                cite="Anthony Billy · Navajo Tribal Utility Authority",
+                checklist_eyebrow="Industry-Specific Safety Content",
+                checklist_h2="How BizLibrary Helps Prevent Workplace Accidents While Reducing Costs",
+                checklist_p="Work hand-in-hand with the BizLibrary Content Team to take advantage of our industry-specific safety content and specialty libraries. BizLibrary is also capable of custom-producing content specific to your business, policies, and/or equipment. Our Content Team fulfills over 100 client requests a year!",
+                checklist_title="Key Topic Areas for Workplace Safety Training Programs",
                 checklist_items=[
-                    "OSHA construction &amp; workplace safety micro-learning",
-                    "Ethics, workplace conduct &amp; cybersecurity compliance",
-                    "Department and jobsite completion tracking",
-                    "Dedicated Client Experience Manager for rollout",
+                    "Safety for Manufacturing: Creating a safe industrial workplace, slips, trips, and falls, hazard recognition",
+                    "Safety for Construction: Electrocution hazards, ladder safety, PPE in construction environments",
+                    "Safety for Healthcare: Lab safety, bloodborne pathogens, PPE, patient handling",
+                    "Safety for Restaurants and Hospitals: Food handling safety, Hazard Analysis Critical Control Points (HACCP)",
                 ],
-                cta_h2="Modernize safety and compliance across your teams.",
+                cta_h2="Get Started with BizLibrary",
+                cta_sub="Check out our comprehensive Safety program playbook.",
             ),
         ),
     ]
 
     for path, title, desc, cfg in industries:
+        cta_sub = cfg.pop("cta_sub", None)
+        body = _solution_template(**cfg)
+        if cta_sub:
+            body = body.replace(closing_cta("../", heading=cfg["cta_h2"]), closing_cta("../", heading=cfg["cta_h2"], sub=cta_sub))
         pages[path] = render_page(
             title=title,
             description=desc,
             prefix="../",
-            active="solutions",
-            body_html=_solution_template(**cfg),
+            active="industries",
+            body_html=body,
         )
 
-    # 22. CUSTOMER STORIES / PROOF HUB (customers/index.html)
     customers_body = f'''
 <section class="hero compact">
   <div class="wrap">
-    <div class="eyebrow">Customer Stories &amp; Outcomes</div>
-    <h1>Real teams. Verified readiness.</h1>
-    <p class="sub">See how HR, Operations, and L&amp;D leaders across manufacturing, healthcare, financial services, and enterprise tech use BizLibrary to cut audit prep and build stronger managers.</p>
-    <div class="trust-strip">
-      <b>G2 Leader, Enterprise · Fall 2026</b>
-      <span class="dot"></span>
-      <span>Dedicated Client Experience Manager for every client</span>
-    </div>
+    <div class="eyebrow">Success Stories</div>
+    <h1>Successful BizLibrary Clients Solving Real-world L&amp;D Problems</h1>
+    <p class="sub">Still not convinced? Explore stories of measurable ROI, heard directly from our clients...</p>
   </div>
 </section>
 
 {proof_rail(
-    [("30 sec", "Audit report pull"), ("13,000<em>+</em>", "Curated courses"), ("500<em>+</em>", "Job roles mapped")],
-    "We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.",
+    [("$800K", "Risk Mitigated"), ("25%", "More Internal Promotions"), ("+56pt", "Skill Score Jump")],
+    "We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds last month—something that used to take me a full day. And our team actually completes their training now.",
     "Michelle M. · Director of Training &amp; Development"
 )}
 
 {logo_bar("../", "Featured clients")}
 
 <section class="section">
-  <div class="wrap" data-filter-group>
-    <div class="lib-top" style="margin-bottom:28px">
-      <div class="pill-tabs">
-        <button type="button" class="pill-tab on" data-filter-tab="all">All Industries</button>
-        <button type="button" class="pill-tab" data-filter-tab="manufacturing">Manufacturing</button>
-        <button type="button" class="pill-tab" data-filter-tab="healthcare">Healthcare</button>
-        <button type="button" class="pill-tab" data-filter-tab="financial">Financial Services</button>
-        <button type="button" class="pill-tab" data-filter-tab="enterprise">Enterprise &amp; Tech</button>
-      </div>
-      <span style="font-size:13px;color:var(--muted)" data-filter-count>Showing 4 of 4 featured items</span>
-    </div>
-
+  <div class="wrap">
     <div class="card-grid two">
-      <div class="card" data-filter-item data-category="manufacturing">
-        <span class="tag">Manufacturing · Compliance &amp; Safety</span>
-        <h3>From spreadsheet tracking to 30-second audit reports</h3>
-        <p>“We went from tracking compliance in spreadsheets to having everything automated. I pulled an audit report in 30 seconds.” — Michelle M., Director of Training &amp; Development.</p>
-        <ul class="check-list">
-          <li>Automated multi-site annual compliance and OSHA safety tracks</li>
-          <li>Eliminated manual follow-up with scheduled manager reminders</li>
-        </ul>
-        <a class="card-link" href="../industries/manufacturing.html">See Manufacturing Solution →</a>
-      </div>
-
-      <div class="card" data-filter-item data-category="enterprise">
-        <span class="tag">Enterprise · BizReady AI Roleplay</span>
-        <h3>Realistic manager coaching before high-stakes reviews</h3>
-        <p>“It feels like practicing with a real person, incredibly realistic and engaging.” Learners paired short leadership micro-lessons with BizReady scenarios grounded in company policy.</p>
-        <ul class="check-list">
-          <li>75% retention with active practice (Learning Pyramid benchmark)</li>
-          <li>Objective readiness scores across every coaching cohort</li>
-        </ul>
-        <a class="card-link" href="../products/bizready.html#roleplay-studio">Try the BizReady Demo →</a>
-      </div>
-
-      <div class="card" data-filter-item data-category="healthcare">
-        <span class="tag">Healthcare · Multi-Clinic Onboarding</span>
-        <h3>Unified HIPAA &amp; supervisor tracks across distributed clinics</h3>
-        <p>Standardized day-one compliance and patient-communication lessons across regional clinics with zero IT lift and a Dedicated Client Experience Manager guiding rollout.</p>
-        <ul class="check-list">
-          <li>Automated role-based assignments by clinic department</li>
-          <li>Clean executive completion reporting for accreditation</li>
-        </ul>
-        <a class="card-link" href="../industries/healthcare.html">See Healthcare Solution →</a>
-      </div>
-
-      <div class="card" data-filter-item data-category="financial">
-        <span class="tag">Financial Services · Open APIs</span>
-        <h3>Automated identity sync and embedded micro-learning</h3>
-        <p>Connected enterprise identity providers via SCIM API v1.2 for Users, Groups, and Training History while syncing curated courses directly into existing learner workflows via Content API v1.1.</p>
-        <ul class="check-list">
-          <li>Zero manual roster uploads or CSV exports</li>
-          <li>Live OpenAPI / Swagger documentation for engineering teams</li>
-        </ul>
-        <a class="card-link" href="../developers/index.html">Explore Developers Portal →</a>
-      </div>
+      <div class="card"><span class="tag">Client Story</span><h3>Condado Tacos Shares How They Increase Internal Promotions with Training</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Balanced Body Leverages BizLMS to Roll Out Hybrid Leadership Program</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>ePlus Provides New Development Opportunities with BizSkills</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Martin Engineering Drives Learning with New Leadership Program</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Milo’s Tea Company Introduces Leadership Program to Fuel Growth</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Fujifilm Fills Skill Gaps with a Robust Learning Program</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Together Credit Union Transforms Its Leaders with a People-First Mindset Training Program</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Challenge Unlimited Delivers a High Quality and Consistent Learning Experience</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Intek Plastics Retain Their Employees with Career Pathing Program</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Navajo Tribal Utility Authority Improves Customer Service and Safety Standards</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>City of Cleveland Modernizes Their Workforce with Online L&amp;D Programs</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
+      <div class="card"><span class="tag">Client Story</span><h3>Viamedia Prioritizes Skills Development to Create a Culture of Continuous Learning</h3><a class="card-link" href="https://www.bizlibrary.com/clients/success-stories/" target="_blank" rel="noopener">Read the Story →</a></div>
     </div>
   </div>
 </section>
 
-{closing_cta("../", heading="Ready to write your team's outcome story?", sub="Book a 20-minute demo tailored to your industry and goals.")}
+<section class="section canvas">
+  <div class="wrap">
+    <div class="sec-center">
+      <div class="eyebrow">What our clients say</div>
+      <h2>Trusted by L&amp;D Leaders Everywhere</h2>
+    </div>
+    <div class="quote-grid">
+      <figure class="quote-card"><blockquote>“BizLibrary is allowing us to complete employee compliance training virtually, but also offer professional development. The platform is intuitive and the content library is constantly growing.”</blockquote><figcaption><b>Dustin H.</b><span>Learning &amp; Development Manager</span><span>Enterprise (1000+ employees)</span></figcaption></figure>
+      <figure class="quote-card"><blockquote>“Our company has tried several LMS platforms before turning to BizLibrary. From implementation to today, the folks at BizLibrary have been incredibly hands on, helpful, prompt, and friendly. We truly feel like a valued customer.”</blockquote><figcaption><b>Hannah M.</b><span>Senior Training &amp; Recruiting Specialist</span><span>Mid-Market Organization</span></figcaption></figure>
+      <figure class="quote-card"><blockquote>“BizLibrary fan since 2018! The off-the-shelf content is new every week, and we've never had a problem pulling course records for audit purposes. Having a dedicated client relations manager is very helpful.”</blockquote><figcaption><b>Michelle M.</b><span>Director of Training &amp; Development</span><span>Mid-Market Organization</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+{closing_cta("../", heading="Talk with a BizRep to get started today!", sub="Join thousands of growing companies that trust BizLibrary to power their people. Launch in days — not months — with a team that has your back.")}
 '''
     pages["customers/index.html"] = render_page(
         title="Customer Stories & Outcomes — BizLibrary",

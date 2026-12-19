@@ -62,11 +62,11 @@ def render_page(
         <button type="button" class="nav-trigger{act("platform")}" aria-expanded="false">Platform {CHEVRON_SVG}</button>
         <div class="dropdown">
           <div class="dd-group-title">BizLibrary Platform</div>
-          <a class="dd-link" href="{u("products/bizlms.html")}"><b>BizLMS</b><span>Enterprise LMS, automated compliance &amp; analytics</span></a>
-          <a class="dd-link" href="{u("products/bizready.html")}"><b>BizReady</b><span>AI roleplay grounded in your playbooks</span></a>
-          <a class="dd-link" href="{u("products/content-libraries.html")}"><b>Content Libraries</b><span>13,000+ expert micro-learning courses</span></a>
-          <a class="dd-link" href="{u("products/bizskills.html")}"><b>BizSkills</b><span>1,500+ skills mapped to 500+ job roles</span></a>
-          <a class="dd-link" href="{u("products/bizai.html")}"><b>BizAI</b><span>Practical AI for learning paths &amp; coaching</span></a>
+          <a class="dd-link" href="{u("products/bizlms.html")}"><b>BizLMS</b><span>Modern AI-powered LMS that’s easy to use &amp; built to scale</span></a>
+          <a class="dd-link" href="{u("products/bizready.html")}"><b>BizReady</b><span>AI-powered Practice &amp; Coaching</span></a>
+          <a class="dd-link" href="{u("products/content-libraries.html")}"><b>Content Library</b><span>13,000+ expert authored courses on compliance, skills &amp; leadership</span></a>
+          <a class="dd-link" href="{u("products/bizskills.html")}"><b>BizSkills</b><span>AI-powered Skills Development</span></a>
+          <a class="dd-link" href="{u("products/bizai.html")}"><b>BizAI</b><span>Artificial intelligence woven throughout the learning experience</span></a>
         </div>
       </div>
 
@@ -75,19 +75,19 @@ def render_page(
         <div class="dropdown wide">
           <div>
             <div class="dd-group-title">By Use Case</div>
-            <a class="dd-link" href="{u("solutions/compliance.html")}"><b>Compliance &amp; Risk</b><span>Automated tracking and 30-second audit reports</span></a>
-            <a class="dd-link" href="{u("solutions/onboarding.html")}"><b>Employee Onboarding</b><span>Structured ramp paths from day one</span></a>
-            <a class="dd-link" href="{u("solutions/leadership.html")}"><b>Leadership Development</b><span>Turn first-time managers into coaches</span></a>
-            <a class="dd-link" href="{u("solutions/sales-enablement.html")}"><b>Sales Enablement</b><span>Playbook practice before live buyer calls</span></a>
-            <a class="dd-link" href="{u("solutions/upskilling.html")}"><b>Workforce Upskilling</b><span>Close role-specific skill gaps at scale</span></a>
+            <a class="dd-link" href="{u("solutions/compliance.html")}"><b>Compliance &amp; Safety Training</b><span>Modern compliance programs that are so much more than checking the box</span></a>
+            <a class="dd-link" href="{u("solutions/onboarding.html")}"><b>Employee Onboarding</b><span>Create a Wow-Worthy Onboarding Experience</span></a>
+            <a class="dd-link" href="{u("solutions/leadership.html")}"><b>Leadership Development</b><span>Develop Leaders at Every Level</span></a>
+            <a class="dd-link" href="{u("solutions/sales-enablement.html")}"><b>Sales &amp; Customer Service</b><span>Retain Your Reps &amp; Create an A+ Customer Experience</span></a>
+            <a class="dd-link" href="{u("solutions/upskilling.html")}"><b>Employee Development</b><span>Learning programs that ignite employee performance and productivity</span></a>
           </div>
           <div>
             <div class="dd-group-title">By Industry</div>
-            <a class="dd-link" href="{u("industries/manufacturing.html")}"><b>Manufacturing</b><span>Safety, OSHA &amp; frontline shift readiness</span></a>
-            <a class="dd-link" href="{u("industries/healthcare.html")}"><b>Healthcare</b><span>Clinical &amp; non-clinical compliance and care</span></a>
-            <a class="dd-link" href="{u("industries/financial-services.html")}"><b>Financial Services</b><span>Regulatory rigor and advisory coaching</span></a>
-            <a class="dd-link" href="{u("industries/retail.html")}"><b>Retail &amp; Hospitality</b><span>Fast associate ramp and store leadership</span></a>
-            <a class="dd-link" href="{u("industries/public-sector.html")}"><b>Public Sector &amp; Construction</b><span>Field safety, compliance &amp; public leadership</span></a>
+            <a class="dd-link" href="{u("industries/manufacturing.html")}"><b>Manufacturing</b><span>Train for Safety. Develop for Performance.</span></a>
+            <a class="dd-link" href="{u("industries/healthcare.html")}"><b>Healthcare</b><span>Engaging and Comprehensive Online Training to Overcome Tough Business Challenges</span></a>
+            <a class="dd-link" href="{u("industries/financial-services.html")}"><b>Financial Services</b><span>All Your Financial Services Training. In One Platform.</span></a>
+            <a class="dd-link" href="{u("industries/retail.html")}"><b>Retail Trade</b><span>Retail Employee Training Built for the Sales Floor.</span></a>
+            <a class="dd-link" href="{u("industries/public-sector.html")}"><b>Workplace Safety</b><span>Keep Your Employees Safe with BizLibrary</span></a>
           </div>
         </div>
       </div>
@@ -132,17 +132,17 @@ def render_page(
       <button type="button" class="drawer-acc-btn">Solutions {CHEVRON_SVG}</button>
       <div class="drawer-acc-panel">
         <div class="drawer-sub-label">Use Cases</div>
-        <a class="drawer-sub-link" href="{u("solutions/compliance.html")}">Compliance &amp; Risk</a>
+        <a class="drawer-sub-link" href="{u("solutions/compliance.html")}">Compliance &amp; Safety</a>
         <a class="drawer-sub-link" href="{u("solutions/onboarding.html")}">Employee Onboarding</a>
         <a class="drawer-sub-link" href="{u("solutions/leadership.html")}">Leadership Development</a>
-        <a class="drawer-sub-link" href="{u("solutions/sales-enablement.html")}">Sales Enablement</a>
-        <a class="drawer-sub-link" href="{u("solutions/upskilling.html")}">Workforce Upskilling</a>
+        <a class="drawer-sub-link" href="{u("solutions/sales-enablement.html")}">Sales &amp; Customer Service</a>
+        <a class="drawer-sub-link" href="{u("solutions/upskilling.html")}">Employee Development</a>
         <div class="drawer-sub-label">Industries</div>
         <a class="drawer-sub-link" href="{u("industries/manufacturing.html")}">Manufacturing</a>
         <a class="drawer-sub-link" href="{u("industries/healthcare.html")}">Healthcare</a>
         <a class="drawer-sub-link" href="{u("industries/financial-services.html")}">Financial Services</a>
-        <a class="drawer-sub-link" href="{u("industries/retail.html")}">Retail &amp; Hospitality</a>
-        <a class="drawer-sub-link" href="{u("industries/public-sector.html")}">Public Sector &amp; Construction</a>
+        <a class="drawer-sub-link" href="{u("industries/retail.html")}">Retail Trade</a>
+        <a class="drawer-sub-link" href="{u("industries/public-sector.html")}">Workplace Safety</a>
       </div>
     </div>
     <a class="drawer-direct" href="{u("products/bizready.html")}">BizReady</a>
@@ -179,10 +179,10 @@ def render_page(
       </div>
       <div class="footer-col">
         <h4>Use Cases</h4>
-        <a href="{u("solutions/compliance.html")}">Compliance &amp; Risk</a>
+        <a href="{u("solutions/compliance.html")}">Compliance &amp; Safety</a>
         <a href="{u("solutions/onboarding.html")}">Onboarding</a>
         <a href="{u("solutions/leadership.html")}">Leadership</a>
-        <a href="{u("solutions/sales-enablement.html")}">Sales Enablement</a>
+        <a href="{u("solutions/sales-enablement.html")}">Sales &amp; Customer Service</a>
         <a href="{u("solutions/upskilling.html")}">Upskilling</a>
       </div>
       <div class="footer-col">
@@ -190,8 +190,8 @@ def render_page(
         <a href="{u("industries/manufacturing.html")}">Manufacturing</a>
         <a href="{u("industries/healthcare.html")}">Healthcare</a>
         <a href="{u("industries/financial-services.html")}">Financial Services</a>
-        <a href="{u("industries/retail.html")}">Retail &amp; Hospitality</a>
-        <a href="{u("industries/public-sector.html")}">Public Sector</a>
+        <a href="{u("industries/retail.html")}">Retail Trade</a>
+        <a href="{u("industries/public-sector.html")}">Workplace Safety</a>
       </div>
       <div class="footer-col">
         <h4>Company &amp; APIs</h4>

@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pages_core import build_core_pages
 from pages_products import build_product_pages
 from pages_solutions import build_solution_pages
+from pages_pricing import build_pricing
 
 
 def main():
@@ -16,6 +17,7 @@ def main():
     all_pages.update(build_core_pages())
     all_pages.update(build_product_pages())
     all_pages.update(build_solution_pages())
+    all_pages["pricing.html"] = build_pricing()
 
     for rel_path, html in sorted(all_pages.items()):
         out_path = os.path.join(ROOT, rel_path)
